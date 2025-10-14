@@ -1,0 +1,183 @@
+{
+  "context": {
+    "domain": "ONDC:TRV14",
+    "location": { "country": { "code": "IND" }, "city": { "code": "*" } },
+    "action": "issue",
+    "core_version": "2.0.0",
+    "bap_id": "ondc.preprod.rzervit.com",
+    "bap_uri": "https://ondc.preprod.rzervit.com/trv14",
+    "bpp_id": "igm-mock-service.ondc.org",
+    "bpp_uri": "https://igm-mock-service.ondc.org/igm-protocol-server-preprod/ondc",
+    "transaction_id": "47e7599b-bc32-4a59-b1b6-b4df2cd82344",
+    "message_id": "d4bd50b8-4d95-46c1-950e-5f4c1abb6232",
+    "timestamp": "2025-10-14T17:47:13.097Z",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "issue": {
+      "id": "9de074ec-04cc-45f9-b1bd-97062cf0f43a",
+      "status": "PROCESSING",
+      "level": "GRIEVANCE",
+      "created_at": "2025-10-14T17:09:23.122Z",
+      "updated_at": "2025-10-14T17:47:13.097Z",
+      "expected_response_time": { "duration": "PT2H" },
+      "expected_resolution_time": { "duration": "P1D" },
+      "refs": [
+        {
+          "ref_id": "176a1d8d-0886-4e24-a903-842ebc25fb00",
+          "ref_type": "ORDER"
+        },
+        { "ref_id": "RZ6C8028", "ref_type": "PROVIDER" },
+        {
+          "ref_id": "0199be1c-db4b-72a9-beff-94ad9551c283",
+          "ref_type": "FULFILMENT"
+        }
+      ],
+      "actors": [
+        {
+          "id": "CUST1",
+          "type": "CONSUMER",
+          "info": {
+            "org": { "name": "ondc.preprod.rzervit.com::ONDC:RET10" },
+            "person": { "name": "Poornesh Chenna" },
+            "contact": {
+              "phone": "9392250800",
+              "email": "support@rzervit.com"
+            }
+          }
+        },
+        {
+          "id": "ondc.preprod.rzervit.com",
+          "type": "INTERFACING_NP",
+          "info": {
+            "org": { "name": "ondc.preprod.rzervit.com::ONDC:RET10" },
+            "person": { "name": "Rzervit" },
+            "contact": { "phone": "9450394039", "email": "support@rzervit.com" }
+          }
+        },
+        {
+          "id": "NP2",
+          "type": "COUNTERPARTY_NP",
+          "info": {
+            "org": { "name": "sellerapp.com::ONDC:RET10" },
+            "person": { "name": "Jane Doe" },
+            "contact": {
+              "phone": "9450394140",
+              "email": "respondentapp@respond.com"
+            }
+          }
+        },
+        {
+          "id": "NP2",
+          "type": "COUNTERPARTY_NP",
+          "info": {
+            "org": { "name": "sellerapp.com::ONDC:RET10" },
+            "person": { "name": "Jane Doe" },
+            "contact": {
+              "phone": "9450394140",
+              "email": "respondentapp@respond.com"
+            }
+          }
+        },
+        {
+          "id": "ondc.preprod.rzervit.com-GRO",
+          "type": "INTERFACING_NP_GRO",
+          "info": {
+            "org": { "name": "ondc.preprod.rzervit.com::ONDC:RET10" },
+            "contact": {
+              "phone": "9450394039",
+              "email": "support@rzervit.com"
+            },
+            "person": { "name": "GRIEVANCE Redressal Office" }
+          }
+        }
+      ],
+      "source_id": "CUST1",
+      "complainant_id": "ondc.preprod.rzervit.com",
+      "descriptor": {
+        "code": "FULFILLMENT",
+        "short_desc": "Not able to scan the QR",
+        "long_desc": "Not able to scan the QR",
+        "additional_desc": { "url": "NA", "content_type": "text/plain" },
+        "images": []
+      },
+      "last_action_id": "A1eb7-cc62-44e8-b72b-2b6e081cb8a0",
+      "actions": [
+        {
+          "id": "A6123-1d90-4fbf-8cde-b657031b1dcc",
+          "descriptor": { "code": "OPEN", "short_desc": "Complaint created" },
+          "updated_at": "2025-10-14T17:09:23.122Z",
+          "action_by": "ondc.preprod.rzervit.com",
+          "actor_details": { "name": "Rzervit" }
+        },
+        {
+          "id": "1",
+          "descriptor": {
+            "code": "PROCESSING",
+            "short_desc": "Processing Complaint"
+          },
+          "updated_at": "2025-10-14T17:16:27.721Z",
+          "action_by": "NP2",
+          "actor_details": { "name": "Sam Manuel" }
+        },
+        {
+          "id": "2",
+          "descriptor": {
+            "code": "INFO_REQUESTED",
+            "short_desc": "Provide Images"
+          },
+          "updated_at": "2025-10-14T17:19:07.518Z",
+          "action_by": "NP2",
+          "actor_details": { "name": "Sam Manuel" }
+        },
+        {
+          "id": "A55f1-e497-41a9-9cae-96bed0abde15",
+          "descriptor": {
+            "code": "INFO_PROVIDED",
+            "images": [
+              "http://buyerapp.com/addtional-details/img3.png",
+              "http://buyerapp.com/addtional-details/img4.png"
+            ],
+            "name": "",
+            "short_desc": "Provided the images"
+          },
+          "updated_at": "2025-10-14T17:22:50.310Z",
+          "action_by": "ondc.preprod.rzervit.com",
+          "actor_details": { "name": "Rzervit" }
+        },
+        {
+          "id": "3",
+          "descriptor": {
+            "code": "PROCESSING",
+            "short_desc": "Processing the Info"
+          },
+          "updated_at": "2025-10-14T17:25:27.573Z",
+          "action_by": "NP2",
+          "actor_details": { "name": "Sam Manuel" }
+        },
+        {
+          "id": "4",
+          "descriptor": {
+            "code": "RESOLUTION_PROPOSED",
+            "short_desc": "Providing refund for the item"
+          },
+          "updated_at": "2025-10-14T17:43:17.584Z",
+          "action_by": "NP2",
+          "actor_details": { "name": "Sam Manuel" },
+          "ref_id": "R_PARENT",
+          "ref_type": "PARENT"
+        },
+        {
+          "id": "A1eb7-cc62-44e8-b72b-2b6e081cb8a0",
+          "descriptor": {
+            "code": "RESOLUTION_ACCEPTED",
+            "short_desc": "Accepted Resolution"
+          },
+          "updated_at": "2025-10-14T17:47:12.865Z",
+          "action_by": "ondc.preprod.rzervit.com",
+          "actor_details": { "name": "Rzervit" }
+        }
+      ]
+    }
+  }
+}

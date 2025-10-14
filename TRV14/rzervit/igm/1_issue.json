@@ -1,0 +1,89 @@
+{
+  "context": {
+    "action": "issue",
+    "bap_id": "ondc.preprod.rzervit.com",
+    "bap_uri": "https://ondc.preprod.rzervit.com/trv14",
+    "bpp_id": "igm-mock-service.ondc.org",
+    "bpp_uri": "https://igm-mock-service.ondc.org/igm-protocol-server-preprod/ondc",
+    "core_version": "2.0.0",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:011" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "7d0a7026-5ed1-478e-8601-f896e9f649ed",
+    "timestamp": "2025-10-14T17:09:23.122Z",
+    "transaction_id": "47e7599b-bc32-4a59-b1b6-b4df2cd82344",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "issue": {
+      "actions": [
+        {
+          "action_by": "ondc.preprod.rzervit.com",
+          "actor_details": { "name": "Rzervit" },
+          "descriptor": {
+            "code": "OPEN",
+            "short_desc": "Complaint created"
+          },
+          "id": "A6123-1d90-4fbf-8cde-b657031b1dcc",
+          "updated_at": "2025-10-14T17:09:23.122Z"
+        }
+      ],
+      "actors": [
+        {
+          "id": "CUST1",
+          "info": {
+            "contact": {
+              "email": "support@rzervit.com",
+              "phone": "9392250800"
+            },
+            "org": { "name": "ondc.preprod.rzervit.com::ONDC:RET10" },
+            "person": { "name": "Poornesh Chenna" }
+          },
+          "type": "CONSUMER"
+        },
+        {
+          "id": "ondc.preprod.rzervit.com",
+          "info": {
+            "contact": {
+              "email": "support@rzervit.com",
+              "phone": "9450394039"
+            },
+            "org": { "name": "ondc.preprod.rzervit.com::ONDC:RET10" },
+            "person": { "name": "Rzervit" }
+          },
+          "type": "INTERFACING_NP"
+        }
+      ],
+      "complainant_id": "ondc.preprod.rzervit.com",
+      "created_at": "2025-10-14T17:09:23.122Z",
+      "descriptor": {
+        "additional_desc": { "content_type": "text/plain", "url": "NA" },
+        "code": "FULFILLMENT",
+        "images": [],
+        "long_desc": "Not able to scan the QR",
+        "short_desc": "Not able to scan the QR"
+      },
+      "expected_resolution_time": { "duration": "P1D" },
+      "expected_response_time": { "duration": "PT2H" },
+      "id": "9de074ec-04cc-45f9-b1bd-97062cf0f43a",
+      "last_action_id": "A6123-1d90-4fbf-8cde-b657031b1dcc",
+      "level": "ISSUE",
+      "refs": [
+        {
+          "ref_id": "176a1d8d-0886-4e24-a903-842ebc25fb00",
+          "ref_type": "ORDER"
+        },
+        { "ref_id": "RZ6C8028", "ref_type": "PROVIDER" },
+        {
+          "ref_id": "0199be1c-db4b-72a9-beff-94ad9551c283",
+          "ref_type": "FULFILMENT"
+        }
+      ],
+      "source_id": "CUST1",
+      "status": "OPEN",
+      "updated_at": "2025-10-14T17:09:23.122Z"
+    }
+  }
+}
