@@ -1,0 +1,144 @@
+{
+  "context": {
+    "domain": "ONDC:RET10",
+    "location": {
+      "city": {
+        "code": "std:080"
+      },
+      "country": {
+        "code": "IND"
+      }
+    },
+    "action": "on_select",
+    "version": "2.0.2",
+    "transaction_id": "21916866-91e5-46d2-93fb-c7b228b08e92",
+    "message_id": "9becb6bd-7169-4f00-819d-e21ed13c8aa6",
+    "timestamp": "2025-10-29T04:49:56.436Z",
+    "bap_id": "preprod.fexstack.com",
+    "bap_uri": "https://preprod.fexstack.com/",
+    "bpp_id": "ondcpreprodb2b.rapidor.co",
+    "bpp_uri": "https://ondcpreprodb2b.rapidor.co/v1/ondc/seller",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "order": {
+      "provider": {
+        "id": "20567c15-13fa-4d98-be49-9e8dfdae039c",
+        "locations": [
+          {
+            "id": "L1"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "dairy003",
+          "fulfillment_ids": [1],
+          "location_ids": ["L1"],
+          "quantity": {
+            "selected": {
+              "count": 11
+            }
+          }
+        }
+      ],
+      "payments": [
+        {
+          "type": "ON-FULFILLMENT",
+          "collected_by": "BPP"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 1,
+          "@ondc/org/provider_name": "Rapidor",
+          "tracking": false,
+          "@ondc/org/category": "Standard Delivery",
+          "@ondc/org/TAT": "P4D",
+          "state": {
+            "descriptor": {
+              "code": "Serviceable"
+            }
+          }
+        }
+      ],
+      "quote": {
+        "breakup": [
+          {
+            "title": "Hide and Seek",
+            "@ondc/org/item_id": "dairy003",
+            "@ondc/org/title_type": "item",
+            "price": {
+              "currency": "INR",
+              "value": "714.29"
+            },
+            "@ondc/org/item_quantity": {
+              "count": 10
+            },
+            "item": {
+              "price": {
+                "currency": "INR",
+                "value": "71.43"
+              }
+            }
+          },
+          {
+            "title": "Tax",
+            "@ondc/org/item_id": "dairy003",
+            "@ondc/org/title_type": "tax",
+            "price": {
+              "currency": "INR",
+              "value": "35.71"
+            }
+          },
+          {
+            "title": "Discount",
+            "@ondc/org/item_id": "dairy003",
+            "@ondc/org/title_type": "discount",
+            "price": {
+              "currency": "INR",
+              "value": "0.00"
+            }
+          },
+          {
+            "title": "Delivery Charge",
+            "@ondc/org/item_id": "1",
+            "@ondc/org/title_type": "delivery",
+            "price": {
+              "currency": "INR",
+              "value": "0.00"
+            }
+          },
+          {
+            "title": "Convenience Fee",
+            "@ondc/org/item_id": "1",
+            "@ondc/org/title_type": "misc",
+            "price": {
+              "currency": "INR",
+              "value": "75.00"
+            }
+          },
+          {
+            "title": "Packing",
+            "@ondc/org/item_id": "1",
+            "@ondc/org/title_type": "packing",
+            "price": {
+              "currency": "INR",
+              "value": "0.00"
+            }
+          }
+        ],
+        "price": {
+          "currency": "INR",
+          "value": "825.00"
+        },
+        "ttl": "P2D"
+      }
+    }
+  },
+  "error": {
+    "type": "DOMAIN-ERROR",
+    "code": "40002",
+    "message": "Hide and Seek is not in stock"
+  }
+}

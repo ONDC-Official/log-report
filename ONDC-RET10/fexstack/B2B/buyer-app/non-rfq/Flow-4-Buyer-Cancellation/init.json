@@ -1,0 +1,134 @@
+{
+    "context": {
+        "domain": "ONDC:RET10",
+        "location": {
+            "city": {
+                "code": "std:080"
+            },
+            "country": {
+                "code": "IND"
+            }
+        },
+        "action": "init",
+        "version": "2.0.2",
+        "bap_id": "preprod.fexstack.com",
+        "bap_uri": "https://preprod.fexstack.com/",
+        "transaction_id": "9449e022-c3b7-4c98-a582-c3a6e5f1c477",
+        "message_id": "08e794f7-f42f-40e2-94ae-9cc4893b317f",
+        "timestamp": "2025-10-29T06:13:04.565Z",
+        "ttl": "PT30S",
+        "bpp_id": "ondcpreprodb2b.rapidor.co",
+        "bpp_uri": "https://ondcpreprodb2b.rapidor.co/v1/ondc/seller"
+    },
+    "message": {
+        "order": {
+            "provider": {
+                "id": "20567c15-13fa-4d98-be49-9e8dfdae039c",
+                "locations": [
+                    {
+                        "id": "L1"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "id": "dairy003",
+                    "location_ids": [
+                        "L1"
+                    ],
+                    "fulfillment_ids": [
+                        "1"
+                    ],
+                    "quantity": {
+                        "selected": {
+                            "count": 1
+                        }
+                    }
+                }
+            ],
+            "billing": {
+                "name": "Pankaj Sharma",
+                "address": "Home: Kirti Singhvi, 13th Main,, Apartment Bangalore, Karnataka, 560001, India. Contact Number: 9886450059",
+                "state": {
+                    "name": "Karnataka"
+                },
+                "city": {
+                    "name": "Bangalore"
+                },
+                "tax_id": "29AFJFS4237D1ZU",
+                "email": "pankajsharma@fexstack.com",
+                "phone": "9886450059"
+            },
+            "fulfillments": [
+                {
+                    "id": "1",
+                    "type": "Delivery",
+                    "stops": [
+                        {
+                            "type": "end",
+                            "location": {
+                                "gps": "26.9154576,75.8189817",
+                                "address": "Home: Kirti Singhvi, 13th Main,, Apartment Bangalore, Karnataka, 560001, India. Contact Number: 9886450059",
+                                "area_code": "302001",
+                                "city": {
+                                    "name": "Bangalore"
+                                },
+                                "country": {
+                                    "code": "IND"
+                                },
+                                "state": {
+                                    "name": "Karnataka"
+                                }
+                            },
+                            "contact": {
+                                "phone": "9886450059"
+                            }
+                        }
+                    ],
+                    "tags": [
+                        {
+                            "descriptor": {
+                                "code": "DELIVERY_TERMS"
+                            },
+                            "list": [
+                                {
+                                    "descriptor": {
+                                        "code": "INCOTERMS"
+                                    },
+                                    "value": "CIF"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "payments": [
+                {
+                    "type": "ON-FULFILLMENT",
+                    "collected_by": "BPP"
+                }
+            ],
+            "tags": [
+                {
+                    "descriptor": {
+                        "code": "buyer_id"
+                    },
+                    "list": [
+                        {
+                            "descriptor": {
+                                "code": "buyer_id_code"
+                            },
+                            "value": "gst"
+                        },
+                        {
+                            "descriptor": {
+                                "code": "buyer_id_no"
+                            },
+                            "value": "29AFJFS4237D1ZU"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
