@@ -1,0 +1,122 @@
+{
+  "context": {
+    "domain": "ONDC:AGR11",
+    "location": {
+      "city": {
+        "code": "std:011"
+      },
+      "country": {
+        "code": "IND"
+      }
+    },
+    "action": "init",
+    "version": "2.0.0",
+    "bap_id": "pvt-staging.agribazaar.com",
+    "bap_uri": "https://pvt-staging.agribazaar.com",
+    "bpp_id": "ondcuat.enam20.in",
+    "bpp_uri": "https://ondcuat.enam20.in/bid/sell",
+    "transaction_id": "e5906913-b809-49de-8b6d-c87d626a1f90",
+    "message_id": "6de31643-f3bc-4c0d-a83b-b7f5c505d0d9",
+    "timestamp": "2025-11-19T10:14:10.676Z",
+    "ttl": "P60S"
+  },
+  "message": {
+    "order": {
+      "provider": {
+        "id": "8fd42a9e-41a1-4d3f-9e5d-84c674f40bbf",
+        "locations": [
+          {
+            "id": "2"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "RJ2074-251114-8",
+          "price": {
+            "currency": "INR",
+            "offered_value": "100.01"
+          },
+          "quantity": {
+            "selected": {
+              "count": 20.0,
+              "measure": {
+                "value": "50.00",
+                "unit": "kg"
+              }
+            }
+          },
+          "category_ids": [
+            "AGR11-1000"
+          ],
+          "location_ids": [
+            "2"
+          ]
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": "FUL-94b56209-00f6-447f-8204-68cfd974b4c7",
+          "stops": [
+            {
+              "location": {
+                "gps": "28.5825765, 77.3188086",
+                "area_code": "201301",
+                "address": "New, Bypass, Huzur, Madhya Pradesh, 462001",
+                "city": {
+                  "name": "Huzur"
+                },
+                "country": {
+                  "code": "IND"
+                },
+                "district": "Bhopal",
+                "state": {
+                  "name": "Madhya Pradesh"
+                }
+              },
+              "type": "end",
+              "time": {
+                "label": "confirmed",
+                "range": {
+                  "start": "2025-11-19T07:35:00.000Z",
+                  "end": "2025-11-19T10:14:10.096Z"
+                }
+              },
+              "contact": {
+                "phone": null
+              }
+            }
+          ]
+        }
+      ],
+      "billing": {
+        "name": "ISHAAN ENTERPRISES",
+        "address": "",
+        "state": {
+          "name": ""
+        },
+        "city": {
+          "name": ""
+        },
+        "tax_id": "",
+        "email": null,
+        "phone": null
+      },
+      "tags": [
+        {
+          "descriptor": {
+            "code": "BUYER_ID"
+          },
+          "list": [
+            {
+              "descriptor": {
+                "code": "MANDI_LICENCE"
+              },
+              "value": "mandi_licence_no"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
