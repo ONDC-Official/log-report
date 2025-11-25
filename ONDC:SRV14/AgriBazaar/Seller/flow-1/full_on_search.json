@@ -1,0 +1,54 @@
+{
+  "context": {
+    "domain": "ONDC:AGR11",
+    "location": {
+      "city": {
+        "code": "std:011"
+      },
+      "country": {
+        "code": "IND"
+      }
+    },
+    "action": "on_search",
+    "version": "2.0.0",
+    "bap_id": "pvt-staging.agribazaar.com",
+    "bap_uri": "https://pvt-staging.agribazaar.com",
+    "bpp_id": "ondcuat.enam20.in",
+    "bpp_uri": "https://ondcuat.enam20.in/bid/sell",
+    "transaction_id": "a5b7cff1-a3c2-4ddb-87c0-e57964c260e2",
+    "message_id": "c468b03d-24cf-40f7-8c9b-58ca978fc600",
+    "timestamp": "2025-11-19T11:10:04.834Z",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "catalog": {
+      "descriptor": {
+        "name": "eNAM (National Agriculture Market)",
+        "short_desc": "Online trading platform for agricultural commodities",
+        "long_desc": "The electronic National Agriculture Market (eNAM) is an Indian government initiative that offers a unified online platform for trading agricultural commodities. It supports over 90 products, ensures real-time price discovery, digital payments, and rapid logistics. eNAM aims to integrate markets nationwide, improving transparency, efficiency, and income for farmers and traders.",
+        "images": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/en/1/13/National_Agriculture_Market_%28eNAM%29_logo.png"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/en/1/13/National_Agriculture_Market_%28eNAM%29_logo.png"
+          }
+        ]
+      },
+      "fulfillments": [
+        {
+          "id": "FUL-6d633c5f-9c5e-4cc5-9574-b5cab672c05f",
+          "type": "Bids"
+        },
+        {
+          "id": "FUL-ec31ae04-2cbc-4d55-beff-01cc4764d516",
+          "type": "Buyer-Fulfilled"
+        },
+        {
+          "id": "FUL-39ef88c1-5a75-4b40-a270-e963ce48de11",
+          "type": "Seller-Fulfilled"
+        }
+      ]
+    }
+  }
+}

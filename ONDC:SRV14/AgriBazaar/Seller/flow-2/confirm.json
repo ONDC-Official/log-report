@@ -1,0 +1,167 @@
+{
+  "context": {
+    "domain": "ONDC:AGR11",
+    "location": {
+      "city": {
+        "code": "std:011"
+      },
+      "country": {
+        "code": "IND"
+      }
+    },
+    "action": "confirm",
+    "version": "2.0.0",
+    "bap_id": "pvt-staging.agribazaar.com",
+    "bap_uri": "https://pvt-staging.agribazaar.com",
+    "bpp_id": "ondcuat.enam20.in",
+    "bpp_uri": "https://ondcuat.enam20.in/bid/sell",
+    "transaction_id": "e5906913-b809-49de-8b6d-c87d626a1f90",
+    "message_id": "0e66251c-669a-4b7f-8708-e1db89c2be95",
+    "timestamp": "2025-11-19T10:14:11.097Z",
+    "ttl": "PT60S"
+  },
+  "message": {
+    "order": {
+      "id": "O55b50516-b371-411a-8f33-ffb83ded64d3",
+      "provider": {
+        "id": "8fd42a9e-41a1-4d3f-9e5d-84c674f40bbf",
+        "locations": [
+          {
+            "id": "2"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "RJ2074-251114-8",
+          "location_ids": [
+            "2"
+          ],
+          "category_ids": [
+            "AGR11-1000"
+          ],
+          "price": {
+            "currency": "INR",
+            "offered_value": "100.01"
+          },
+          "quantity": {
+            "selected": {
+              "count": 20.0,
+              "measure": {
+                "value": "50.00",
+                "unit": "kg"
+              }
+            }
+          }
+        }
+      ],
+      "billing": {
+        "name": "ISHAAN ENTERPRISES"
+      },
+      "fulfillments": [
+        {
+          "id": "FUL-94b56209-00f6-447f-8204-68cfd974b4c7",
+          "stops": [
+            {
+              "location": {
+                "gps": "28.5825765, 77.3188086",
+                "address": "New, Bypass, Huzur, Madhya Pradesh, 462001",
+                "city": {
+                  "name": "Huzur"
+                },
+                "district": "Bhopal",
+                "state": {
+                  "name": "Madhya Pradesh"
+                },
+                "country": {
+                  "code": "IND"
+                },
+                "area_code": "201301"
+              },
+              "type": "end",
+              "time": {
+                "label": "confirmed",
+                "range": {
+                  "start": "2025-11-19T07:35:00.000Z",
+                  "end": "2025-11-19T10:14:10.096Z"
+                }
+              },
+              "person": {
+                "name": "Ramu"
+              },
+              "instructions": {
+                "name": "Special Instructions",
+                "short_desc": "Customer Special Instructions"
+              }
+            }
+          ]
+        }
+      ],
+      "quote": {
+        "price": {
+          "currency": "INR",
+          "value": "2000.2"
+        },
+        "breakup": [
+          {
+            "item": {
+              "id": "RJ2074-251114-8",
+              "price": {
+                "currency": "INR",
+                "value": "100.01"
+              },
+              "quantity": {
+                "selected": {
+                  "count": 20.0,
+                  "measure": {
+                    "value": "50.00",
+                    "unit": "kg"
+                  }
+                }
+              }
+            },
+            "title": "RJ2074-251114-8:CHANA",
+            "price": {
+              "currency": "INR",
+              "value": "2000.2"
+            },
+            "tags": [
+              {
+                "display": true,
+                "descriptor": {
+                  "code": "title"
+                },
+                "list": [
+                  {
+                    "descriptor": {
+                      "code": "type"
+                    },
+                    "value": "item"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ttl": "PT24H"
+      },
+      "payments": [
+        {
+          "id": "PY-d96de7bf-0afb-48e9-ae90-886d031b8d8f",
+          "collected_by": "BPP",
+          "url": "https://www.enam-public-payment-gateway.com/PY-d96de7bf-0afb-48e9-ae90-886d031b8d8f",
+          "params": {
+            "amount": "2000.2",
+            "currency": "INR",
+            "bank_account_number": "502345678910",
+            "virtual_payment_address": "enam@icici"
+          },
+          "type": "ON-FULFILLMENT",
+          "status": "NOT-PAID"
+        }
+      ],
+      "created_at": "2025-11-19T10:14:11.097Z",
+      "updated_at": "2025-11-19T10:14:11.097Z"
+    }
+  }
+}

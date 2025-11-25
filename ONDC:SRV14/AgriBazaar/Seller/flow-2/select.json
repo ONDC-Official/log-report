@@ -1,0 +1,108 @@
+{
+  "context": {
+    "domain": "ONDC:AGR11",
+    "location": {
+      "city": {
+        "code": "std:011"
+      },
+      "country": {
+        "code": "IND"
+      }
+    },
+    "action": "select",
+    "version": "2.0.0",
+    "bap_id": "pvt-staging.agribazaar.com",
+    "bap_uri": "https://pvt-staging.agribazaar.com",
+    "bpp_id": "ondcuat.enam20.in",
+    "bpp_uri": "https://ondcuat.enam20.in/bid/sell",
+    "transaction_id": "e5906913-b809-49de-8b6d-c87d626a1f90",
+    "message_id": "5b2d02eb-bdc7-4349-b375-319c8dcc552a",
+    "timestamp": "2025-11-19T10:14:09.275Z",
+    "ttl": "PT60S"
+  },
+  "message": {
+    "order": {
+      "provider": {
+        "id": "8fd42a9e-41a1-4d3f-9e5d-84c674f40bbf",
+        "locations": [
+          {
+            "id": "2",
+            "gps": "26.81232,75.74618",
+            "address": "JAIPUR GRAIN, Jaipur, Rajasthan : 302003",
+            "city": {
+              "name": "JAIPUR",
+              "code": "std:141"
+            },
+            "district": "Jaipur",
+            "state": {
+              "name": "Rajasthan",
+              "code": "RJ"
+            },
+            "country": {
+              "code": "IND"
+            },
+            "area_code": "302003"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "RJ2074-251114-8",
+          "location_ids": [
+            "2"
+          ],
+          "category_ids": [
+            "AGR11-1000"
+          ],
+          "price": {
+            "currency": "INR",
+            "offered_value": "100.01"
+          },
+          "quantity": {
+            "selected": {
+              "count": 20,
+              "measure": {
+                "unit": "kg",
+                "value": "50.00"
+              }
+            }
+          }
+        }
+      ],
+      "fulfillments": [
+        {
+          "stops": [
+            {
+              "type": "end",
+              "time": {
+                "label": "selected",
+                "range": {
+                  "start": "2025-11-19T13:05:00.000+05:30"
+                }
+              },
+              "location": {
+                "gps": "28.5825765, 77.3188086",
+                "area_code": "201301"
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "descriptor": {
+            "code": "BUYER_ID"
+          },
+          "list": [
+            {
+              "descriptor": {
+                "code": "MANDI_LICENCE"
+              },
+              "value": "mandi_licence_no"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
