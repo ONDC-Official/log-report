@@ -1,0 +1,26 @@
+{
+      "context": {
+        "domain": "ONDC:TRV10",
+        "action": "status",
+        "location": {
+          "country": {
+            "code": "IND"
+          },
+          "city": {
+            "code": "std:044"
+          }
+        },
+        "version": "2.1.0",
+        "bap_id": "preprod.ftdev.in",
+        "bap_uri": "https://preprod.ftdev.in",
+        "bpp_id": "workbench.ondc.tech",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "message_id": "a50cba1a-b0d5-41cd-9ad4-6fe33c905490",
+        "timestamp": "2025-12-02T08:50:05.452Z",
+        "ttl": "PT30S"
+      },
+      "message": {
+        "order_id": "io5sl9penr"
+      }
+    }

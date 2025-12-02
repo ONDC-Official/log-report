@@ -1,0 +1,80 @@
+{
+      "context": {
+        "domain": "ONDC:TRV10",
+        "action": "search",
+        "location": {
+          "country": {
+            "code": "IND"
+          },
+          "city": {
+            "code": "std:044"
+          }
+        },
+        "version": "2.1.0",
+        "bap_id": "preprod.ftdev.in",
+        "bap_uri": "https://preprod.ftdev.in",
+        "transaction_id": "2081c4f6-650c-48d6-a322-80f81e52989b",
+        "message_id": "ce43771c-b832-4d16-96cd-62d17a1c69a3",
+        "timestamp": "2025-11-21T07:13:32.803Z",
+        "ttl": "PT30S"
+      },
+      "message": {
+        "intent": {
+          "fulfillment": {
+            "stops": [
+              {
+                "location": {
+                  "gps": "13.064511,80.266065"
+                },
+                "type": "START"
+              },
+              {
+                "location": {
+                  "gps": "13.014712,80.223993"
+                },
+                "type": "END"
+              }
+            ]
+          },
+          "payment": {
+            "collected_by": "BPP",
+            "tags": [
+              {
+                "descriptor": {
+                  "code": "BUYER_FINDER_FEES"
+                },
+                "display": false,
+                "list": [
+                  {
+                    "descriptor": {
+                      "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                    },
+                    "value": "1"
+                  }
+                ]
+              },
+              {
+                "descriptor": {
+                  "code": "SETTLEMENT_TERMS"
+                },
+                "display": false,
+                "list": [
+                  {
+                    "descriptor": {
+                      "code": "DELAY_INTEREST"
+                    },
+                    "value": "5"
+                  },
+                  {
+                    "descriptor": {
+                      "code": "STATIC_TERMS"
+                    },
+                    "value": "https://example-test-bap.com/static-terms.txt"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }

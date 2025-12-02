@@ -1,0 +1,4159 @@
+[
+  {
+    "req": {
+      "context": {
+        "domain": "ONDC:TRV10",
+        "action": "search",
+        "location": {
+          "country": {
+            "code": "IND"
+          },
+          "city": {
+            "code": "std:044"
+          }
+        },
+        "version": "2.1.0",
+        "bap_id": "preprod.ftdev.in",
+        "bap_uri": "https://preprod.ftdev.in",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "message_id": "6b868544-7583-445d-b1a5-807f20fd821a",
+        "timestamp": "2025-12-02T08:47:25.844Z",
+        "ttl": "PT30S"
+      },
+      "message": {
+        "intent": {
+          "category": {
+            "descriptor": {
+              "code": "ON_DEMAND_TRIP"
+            }
+          },
+          "tags": [
+            {
+              "descriptor": {
+                "name": "BAP Terms of Engagement",
+                "code": "BAP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "0"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                }
+              ]
+            }
+          ],
+          "fulfillment": {
+            "stops": [
+              {
+                "location": {
+                  "gps": "13.0516003,80.2175061"
+                },
+                "type": "START"
+              },
+              {
+                "location": {
+                  "gps": "12.9811,80.1596"
+                },
+                "type": "END"
+              }
+            ]
+          },
+          "payment": {
+            "collected_by": "BPP"
+          }
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "Signature keyId=\"preprod.ftdev.in|a2f9c68b-4f7c-412b-b3d3-76abf9d724c7|ed25519\",algorithm=\"ed25519\",created=\"1764665245\",expires=\"1764668845\",headers=\"(created) (expires) digest\",signature=\"2JHR6ark5or3XQctmEQnYZSA+sdlkB2zl5DZX5SieHKUIZKCnNHf2X2qe7dq76BFNmHLD2WrxPXCO1f1vfE3Aw==\""
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_search",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "6b868544-7583-445d-b1a5-807f20fd821a",
+        "timestamp": "2025-12-02T08:47:27.820Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "catalog": {
+          "descriptor": {
+            "name": "Mobility Servies BPP"
+          },
+          "providers": [
+            {
+              "fulfillments": [
+                {
+                  "id": "F1",
+                  "stops": [
+                    {
+                      "location": {
+                        "gps": "13.0516003,80.2175061"
+                      },
+                      "type": "START",
+                      "instructions": {
+                        "short_desc": "short description of the location",
+                        "long_desc": "long description of the location"
+                      }
+                    },
+                    {
+                      "location": {
+                        "gps": "12.9811,80.1596"
+                      },
+                      "type": "END",
+                      "instructions": {
+                        "short_desc": "short description of the location",
+                        "long_desc": "long description of the location"
+                      }
+                    }
+                  ],
+                  "type": "DELIVERY",
+                  "vehicle": {
+                    "category": "AUTO_RICKSHAW",
+                    "variant": "AUTO_RICKSHAW"
+                  }
+                },
+                {
+                  "id": "F2",
+                  "stops": [
+                    {
+                      "location": {
+                        "gps": "13.0516003,80.2175061"
+                      },
+                      "type": "START",
+                      "instructions": {
+                        "short_desc": "short description of the location",
+                        "long_desc": "long description of the location"
+                      }
+                    },
+                    {
+                      "location": {
+                        "gps": "12.9811,80.1596"
+                      },
+                      "type": "END",
+                      "instructions": {
+                        "short_desc": "short description of the location",
+                        "long_desc": "long description of the location"
+                      }
+                    }
+                  ],
+                  "type": "DELIVERY",
+                  "vehicle": {
+                    "category": "CAB",
+                    "variant": "SEDAN"
+                  }
+                }
+              ],
+              "id": "P1",
+              "items": [
+                {
+                  "descriptor": {
+                    "code": "RIDE",
+                    "name": "Auto Ride"
+                  },
+                  "category_ids": [
+                    "198392"
+                  ],
+                  "fulfillment_ids": [
+                    "F1"
+                  ],
+                  "id": "I1",
+                  "location_ids": [
+                    "L1",
+                    "L3"
+                  ],
+                  "price": {
+                    "currency": "INR",
+                    "maximum_value": "176",
+                    "minimum_value": "136",
+                    "value": "146"
+                  },
+                  "tags": [
+                    {
+                      "descriptor": {
+                        "code": "FEATURE_LIST",
+                        "name": "Feature list"
+                      },
+                      "list": [
+                        {
+                          "value": "NON_AC"
+                        },
+                        {
+                          "value": "LOW_PRICE"
+                        },
+                        {
+                          "value": "DOORSTEP_PICK_UP"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "RIDE",
+                    "name": "CAB Economy Ride"
+                  },
+                  "category_ids": [
+                    "198392"
+                  ],
+                  "fulfillment_ids": [
+                    "F2"
+                  ],
+                  "id": "I2",
+                  "location_ids": [
+                    "L2",
+                    "L4"
+                  ],
+                  "price": {
+                    "currency": "INR",
+                    "maximum_value": "236",
+                    "minimum_value": "206",
+                    "value": "206"
+                  },
+                  "tags": [
+                    {
+                      "descriptor": {
+                        "code": "FEATURE_LIST",
+                        "name": "Feature list"
+                      },
+                      "list": [
+                        {
+                          "value": "AC"
+                        },
+                        {
+                          "value": "LOW_PRICE"
+                        },
+                        {
+                          "value": "FREE_WIFI"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "locations": [
+                {
+                  "gps": "13.048024,80.220321",
+                  "id": "L1"
+                },
+                {
+                  "gps": "13.047277,80.214441",
+                  "id": "L2"
+                },
+                {
+                  "gps": "13.048467,80.213177",
+                  "id": "L3"
+                },
+                {
+                  "gps": "13.054506,80.217960",
+                  "id": "L4"
+                }
+              ],
+              "payments": [
+                {
+                  "collected_by": "BPP"
+                }
+              ],
+              "categories": [
+                {
+                  "id": "198392",
+                  "descriptor": {
+                    "code": "ON_DEMAND_TRIP",
+                    "name": "on demand"
+                  }
+                }
+              ]
+            }
+          ],
+          "tags": [
+            {
+              "descriptor": {
+                "code": "BPP_TERMS",
+                "name": "BPP Terms of Engagement"
+              },
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "domain": "ONDC:TRV10",
+        "action": "select",
+        "location": {
+          "country": {
+            "code": "IND"
+          },
+          "city": {
+            "code": "std:044"
+          }
+        },
+        "version": "2.1.0",
+        "bap_id": "preprod.ftdev.in",
+        "bap_uri": "https://preprod.ftdev.in",
+        "bpp_id": "workbench.ondc.tech",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "message_id": "41b0b25f-f60c-4174-967b-514b251ecbd8",
+        "timestamp": "2025-12-02T08:48:00.026Z",
+        "ttl": "PT30S"
+      },
+      "message": {
+        "order": {
+          "items": [
+            {
+              "id": "I1"
+            }
+          ],
+          "fulfillments": [
+            {
+              "id": "F1"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          }
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "Signature keyId=\"preprod.ftdev.in|a2f9c68b-4f7c-412b-b3d3-76abf9d724c7|ed25519\",algorithm=\"ed25519\",created=\"1764665280\",expires=\"1764668880\",headers=\"(created) (expires) digest\",signature=\"8gtNKNDxt1S1UFeSfar2C6tIVKTLnlc3LcjvwyMYRvsw83P0Tys6KEO63ixCpJ7X9ECzkmCwHWJ/f79Eq0abCg==\""
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_select",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "41b0b25f-f60c-4174-967b-514b251ecbd8",
+        "timestamp": "2025-12-02T08:48:02.516Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "order": {
+          "fulfillments": [
+            {
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START",
+                  "instructions": {
+                    "short_desc": "short description of the location",
+                    "long_desc": "long description of the location"
+                  }
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END",
+                  "instructions": {
+                    "short_desc": "short description of the location",
+                    "long_desc": "long description of the location"
+                  }
+                }
+              ],
+              "type": "DELIVERY",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "ROUTE_INFO",
+                    "name": "Route Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "ENCODED_POLYLINE",
+                        "name": "Path"
+                      },
+                      "value": "_p~iF~ps|U_ulLnnqC_mqNvxq`@"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAYPOINTS",
+                        "name": "Waypoints"
+                      },
+                      "value": "[{\"gps\":\"12.909982, 77.611822\"},{\"gps\":\"12.909982,77.611822\"},{\"gps\":\"12.909982,77.611822\"},{\"gps\":\"12.909982, 77.611822\"}]"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "descriptor": {
+                "code": "RIDE",
+                "name": "Auto Ride"
+              },
+              "category_ids": [
+                "198392"
+              ],
+              "fulfillment_ids": [
+                "F1"
+              ],
+              "id": "I1",
+              "location_ids": [
+                "L1",
+                "L3"
+              ],
+              "price": {
+                "currency": "INR",
+                "maximum_value": "176",
+                "minimum_value": "136",
+                "value": "146"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "FARE_POLICY",
+                    "name": "Daytime Charges"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE"
+                      },
+                      "value": "30"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE_DISTANCE_KM"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PER_KM_CHARGE"
+                      },
+                      "value": "15"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PICKUP_CHARGE"
+                      },
+                      "value": "10"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAITING_CHARGE_PER_MIN"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_CHARGE_MULTIPLIER"
+                      },
+                      "value": "1.5"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_START_TIME"
+                      },
+                      "value": "22:00:00"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_END_TIME"
+                      },
+                      "value": "05:00:00"
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "INFO",
+                    "name": "General Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "DISTANCE_TO_NEAREST_DRIVER_METER"
+                      },
+                      "value": "661"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "ETA_TO_NEAREST_DRIVER_MIN"
+                      },
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "quote": {
+            "breakup": [
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "30"
+                },
+                "title": "BASE_FARE"
+              },
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "116"
+                },
+                "title": "DISTANCE_FARE"
+              }
+            ],
+            "price": {
+              "currency": "INR",
+              "value": "146"
+            },
+            "ttl": "PT200S"
+          }
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "domain": "ONDC:TRV10",
+        "action": "init",
+        "location": {
+          "country": {
+            "code": "IND"
+          },
+          "city": {
+            "code": "std:044"
+          }
+        },
+        "version": "2.1.0",
+        "bap_id": "preprod.ftdev.in",
+        "bap_uri": "https://preprod.ftdev.in",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "message_id": "dc7fb32f-11bb-4741-9b07-98819f6b7615",
+        "timestamp": "2025-12-02T08:48:32.337Z",
+        "ttl": "PT30S"
+      },
+      "message": {
+        "order": {
+          "billing": {
+            "name": "test"
+          },
+          "fulfillments": [
+            {
+              "customer": {
+                "contact": {
+                  "phone": "9790119776"
+                },
+                "person": {
+                  "name": "test"
+                }
+              },
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START"
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END"
+                }
+              ],
+              "type": "SELF_PICKUP",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW"
+              }
+            }
+          ],
+          "items": [
+            {
+              "id": "I1"
+            }
+          ],
+          "tags": [
+            {
+              "descriptor": {
+                "name": "BAP Terms of Engagement",
+                "code": "BAP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "P30D"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "NEFT"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "0"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_CODE"
+                  },
+                  "value": "IOBA0000038"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                  },
+                  "value": "003802000005200"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_VIRTUAL_PAYMENT_ADDRESS"
+                  },
+                  "value": "9988199772@okicic"
+                }
+              ]
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "status": "NOT-PAID",
+              "type": "ON-FULFILLMENT"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          }
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "Signature keyId=\"preprod.ftdev.in|a2f9c68b-4f7c-412b-b3d3-76abf9d724c7|ed25519\",algorithm=\"ed25519\",created=\"1764665312\",expires=\"1764668912\",headers=\"(created) (expires) digest\",signature=\"Q9Y1/PJyyJI0+tqgOiuC+02jASiu5xvGjTp26hQ4+owPB3ZfRD39x6+rYvBply5gaWwxBqUu/UMYTwBmtIPyCA==\""
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_init",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "dc7fb32f-11bb-4741-9b07-98819f6b7615",
+        "timestamp": "2025-12-02T08:48:34.211Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "order": {
+          "cancellation_terms": [
+            {
+              "cancellation_fee": {
+                "percentage": "0"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ASSIGNED"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "30"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ENROUTE_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "50"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ARRIVED_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "percentage": "100"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_STARTED"
+                }
+              },
+              "reason_required": true
+            }
+          ],
+          "fulfillments": [
+            {
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START",
+                  "instructions": {
+                    "short_desc": "short description of the location",
+                    "long_desc": "long description of the location"
+                  }
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END",
+                  "instructions": {
+                    "short_desc": "short description of the location",
+                    "long_desc": "long description of the location"
+                  }
+                }
+              ],
+              "type": "DELIVERY",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "ROUTE_INFO",
+                    "name": "Route Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "ENCODED_POLYLINE",
+                        "name": "Path"
+                      },
+                      "value": "_p~iF~ps|U_ulLnnqC_mqNvxq`@"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAYPOINTS",
+                        "name": "Waypoints"
+                      },
+                      "value": "[{\"gps\":\"12.909982, 77.611822\"},{\"gps\":\"12.909982,77.611822\"},{\"gps\":\"12.909982,77.611822\"},{\"gps\":\"12.909982, 77.611822\"}]"
+                    }
+                  ]
+                }
+              ],
+              "customer": {
+                "contact": {
+                  "phone": "9876556789"
+                },
+                "person": {
+                  "name": "Joe Adams"
+                }
+              }
+            }
+          ],
+          "items": [
+            {
+              "descriptor": {
+                "code": "RIDE",
+                "name": "Auto Ride"
+              },
+              "category_ids": [
+                "198392"
+              ],
+              "fulfillment_ids": [
+                "F1"
+              ],
+              "id": "I1",
+              "location_ids": [
+                "L1",
+                "L3"
+              ],
+              "price": {
+                "currency": "INR",
+                "maximum_value": "176",
+                "minimum_value": "136",
+                "value": "146"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "FARE_POLICY",
+                    "name": "Daytime Charges"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE"
+                      },
+                      "value": "30"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE_DISTANCE_KM"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PER_KM_CHARGE"
+                      },
+                      "value": "15"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PICKUP_CHARGE"
+                      },
+                      "value": "10"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAITING_CHARGE_PER_MIN"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_CHARGE_MULTIPLIER"
+                      },
+                      "value": "1.5"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_START_TIME"
+                      },
+                      "value": "22:00:00"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_END_TIME"
+                      },
+                      "value": "05:00:00"
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "INFO",
+                    "name": "General Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "DISTANCE_TO_NEAREST_DRIVER_METER"
+                      },
+                      "value": "661"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "ETA_TO_NEAREST_DRIVER_MIN"
+                      },
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "payment_ids": [
+                "u55ctgea05"
+              ]
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "id": "u55ctgea05",
+              "status": "NOT-PAID",
+              "type": "ON-FULFILLMENT"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "quote": {
+            "breakup": [
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "30"
+                },
+                "title": "BASE_FARE"
+              },
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "116"
+                },
+                "title": "DISTANCE_FARE"
+              }
+            ],
+            "price": {
+              "currency": "INR",
+              "value": "146"
+            },
+            "ttl": "PT200S"
+          },
+          "tags": [
+            {
+              "descriptor": {
+                "code": "BPP_TERMS",
+                "name": "BPP Terms of Engagement"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "domain": "ONDC:TRV10",
+        "action": "confirm",
+        "location": {
+          "country": {
+            "code": "IND"
+          },
+          "city": {
+            "code": "std:044"
+          }
+        },
+        "version": "2.1.0",
+        "bap_id": "preprod.ftdev.in",
+        "bap_uri": "https://preprod.ftdev.in",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "message_id": "da580187-f181-47f8-84c4-e1b56cee9066",
+        "timestamp": "2025-12-02T08:49:03.253Z",
+        "ttl": "PT30S"
+      },
+      "message": {
+        "order": {
+          "billing": {
+            "name": "test"
+          },
+          "fulfillments": [
+            {
+              "customer": {
+                "contact": {
+                  "phone": "9790119776"
+                },
+                "person": {
+                  "name": "test"
+                }
+              },
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "START"
+                },
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "END"
+                }
+              ],
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW"
+              }
+            }
+          ],
+          "items": [
+            {
+              "id": "I1"
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "id": "u55ctgea05",
+              "status": "NOT-PAID",
+              "type": "ON-FULFILLMENT"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "tags": [
+            {
+              "descriptor": {
+                "name": "BAP Terms of Engagement",
+                "code": "BAP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "P30D"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "NEFT"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "0"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_CODE"
+                  },
+                  "value": "IOBA0000038"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                  },
+                  "value": "003802000005200"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_VIRTUAL_PAYMENT_ADDRESS"
+                  },
+                  "value": "9988199772@okicic"
+                }
+              ]
+            },
+            {
+              "descriptor": {
+                "code": "BPP_TERMS",
+                "name": "BPP Terms of Engagement"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "0"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "NEFT"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "P30D"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "Signature keyId=\"preprod.ftdev.in|a2f9c68b-4f7c-412b-b3d3-76abf9d724c7|ed25519\",algorithm=\"ed25519\",created=\"1764665343\",expires=\"1764668943\",headers=\"(created) (expires) digest\",signature=\"TXEGU7ZtWwh+G97Cr2m3Lhe9IZaKFUkUUkP3CsELFZ5R1maPojJafrjV9IVDkpczz9TNAF97kmADoAQqLBQ/DA==\""
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_confirm",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "da580187-f181-47f8-84c4-e1b56cee9066",
+        "timestamp": "2025-12-02T08:49:05.181Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "order": {
+          "cancellation_terms": [
+            {
+              "cancellation_fee": {
+                "percentage": "0"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ASSIGNED"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "30"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ENROUTE_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "50"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ARRIVED_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "percentage": "100"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_STARTED"
+                }
+              },
+              "reason_required": true
+            }
+          ],
+          "fulfillments": [
+            {
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START",
+                  "instructions": {
+                    "short_desc": "short description of the location",
+                    "long_desc": "long description of the location"
+                  }
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END",
+                  "instructions": {
+                    "short_desc": "short description of the location",
+                    "long_desc": "long description of the location"
+                  }
+                }
+              ],
+              "type": "DELIVERY",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW",
+                "make": "Bajaj",
+                "model": "Compact RE",
+                "registration": "KA-01-AD-9876"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "ROUTE_INFO",
+                    "name": "Route Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "ENCODED_POLYLINE",
+                        "name": "Path"
+                      },
+                      "value": "_p~iF~ps|U_ulLnnqC_mqNvxq`@"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAYPOINTS",
+                        "name": "Waypoints"
+                      },
+                      "value": "[{\"gps\":\"12.909982, 77.611822\"},{\"gps\":\"12.909982,77.611822\"},{\"gps\":\"12.909982,77.611822\"},{\"gps\":\"12.909982, 77.611822\"}]"
+                    }
+                  ]
+                }
+              ],
+              "customer": {
+                "contact": {
+                  "phone": "9876556789"
+                },
+                "person": {
+                  "name": "Joe Adams"
+                }
+              },
+              "state": {
+                "descriptor": {
+                  "code": "RIDE_CONFIRMED"
+                }
+              },
+              "agent": {
+                "contact": {
+                  "phone": "9856798567"
+                },
+                "person": {
+                  "name": "Jason Roy"
+                }
+              }
+            }
+          ],
+          "id": "io5sl9penr",
+          "items": [
+            {
+              "descriptor": {
+                "code": "RIDE",
+                "name": "Auto Ride"
+              },
+              "category_ids": [
+                "198392"
+              ],
+              "fulfillment_ids": [
+                "F1"
+              ],
+              "id": "I1",
+              "location_ids": [
+                "L1",
+                "L3"
+              ],
+              "price": {
+                "currency": "INR",
+                "maximum_value": "176",
+                "minimum_value": "136",
+                "value": "146"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "FARE_POLICY",
+                    "name": "Daytime Charges"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE"
+                      },
+                      "value": "30"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE_DISTANCE_KM"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PER_KM_CHARGE"
+                      },
+                      "value": "15"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PICKUP_CHARGE"
+                      },
+                      "value": "10"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAITING_CHARGE_PER_MIN"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_CHARGE_MULTIPLIER"
+                      },
+                      "value": "1.5"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_START_TIME"
+                      },
+                      "value": "22:00:00"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_END_TIME"
+                      },
+                      "value": "05:00:00"
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "INFO",
+                    "name": "General Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "DISTANCE_TO_NEAREST_DRIVER_METER"
+                      },
+                      "value": "661"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "ETA_TO_NEAREST_DRIVER_MIN"
+                      },
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "payment_ids": [
+                "u55ctgea05"
+              ]
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "id": "PA1",
+              "status": "NOT-PAID",
+              "type": "ON-FULFILLMENT"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "quote": {
+            "breakup": [
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "30"
+                },
+                "title": "BASE_FARE"
+              },
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "116"
+                },
+                "title": "DISTANCE_FARE"
+              }
+            ],
+            "price": {
+              "currency": "INR",
+              "value": "146"
+            },
+            "ttl": "PT200S"
+          },
+          "status": "ACTIVE",
+          "created_at": "2025-12-02T08:49:05.184Z",
+          "updated_at": "2025-12-02T08:49:05.184Z",
+          "tags": [
+            {
+              "descriptor": {
+                "code": "BAP_TERMS",
+                "name": "BAP Terms of Engagement"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_CODE"
+                  },
+                  "value": "XXXXXXXX"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                  },
+                  "value": "xxxxxxxxxxxxxx"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_VIRTUAL_PAYMENT_ADDRESS"
+                  },
+                  "value": "9988199772@okicic"
+                }
+              ]
+            },
+            {
+              "descriptor": {
+                "code": "BPP_TERMS",
+                "name": "BPP Terms of Engagement"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_update",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "6616a297-a348-48d4-8d03-644316ffab9a",
+        "timestamp": "2025-12-02T08:49:08.789Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "order": {
+          "tags": [
+            {
+              "descriptor": {
+                "code": "BAP_TERMS",
+                "name": "BAP Terms of Engagement"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_CODE"
+                  },
+                  "value": "XXXXXXXX"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                  },
+                  "value": "xxxxxxxxxxxxxx"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_VIRTUAL_PAYMENT_ADDRESS"
+                  },
+                  "value": "9988199772@okicic"
+                }
+              ]
+            },
+            {
+              "descriptor": {
+                "code": "BPP_TERMS",
+                "name": "BPP Terms of Engagement"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                }
+              ]
+            }
+          ],
+          "cancellation_terms": [
+            {
+              "cancellation_fee": {
+                "percentage": "0"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ASSIGNED"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "30"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ENROUTE_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "50"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ARRIVED_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "percentage": "100"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_STARTED"
+                }
+              },
+              "reason_required": true
+            }
+          ],
+          "fulfillments": [
+            {
+              "customer": {
+                "contact": {
+                  "phone": "9790119776"
+                },
+                "person": {
+                  "name": "test"
+                }
+              },
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START"
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END"
+                }
+              ],
+              "type": "SELF_PICKUP",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW",
+                "registration": "DL01AB1234"
+              },
+              "agent": {
+                "person": {
+                  "name": "Driver Name"
+                },
+                "contact": {
+                  "phone": "9876543210"
+                }
+              },
+              "state": {
+                "descriptor": {
+                  "code": "RIDE_ENDED"
+                }
+              }
+            }
+          ],
+          "id": "O1",
+          "items": [
+            {
+              "descriptor": {
+                "code": "RIDE",
+                "name": "Auto Ride"
+              },
+              "category_ids": [
+                "198392"
+              ],
+              "fulfillment_ids": [
+                "F1"
+              ],
+              "id": "I1",
+              "location_ids": [
+                "L1",
+                "L3"
+              ],
+              "price": {
+                "currency": "INR",
+                "maximum_value": "176",
+                "minimum_value": "136",
+                "value": "146"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "FARE_POLICY",
+                    "name": "Daytime Charges"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE"
+                      },
+                      "value": "30"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE_DISTANCE_KM"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PER_KM_CHARGE"
+                      },
+                      "value": "15"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PICKUP_CHARGE"
+                      },
+                      "value": "10"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAITING_CHARGE_PER_MIN"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_CHARGE_MULTIPLIER"
+                      },
+                      "value": "1.5"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_START_TIME"
+                      },
+                      "value": "22:00:00"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_END_TIME"
+                      },
+                      "value": "05:00:00"
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "INFO",
+                    "name": "General Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "DISTANCE_TO_NEAREST_DRIVER_METER"
+                      },
+                      "value": "661"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "ETA_TO_NEAREST_DRIVER_MIN"
+                      },
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "payment_ids": [
+                "u55ctgea05"
+              ]
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "id": "PA1",
+              "status": "NOT-PAID",
+              "type": "ON-FULFILLMENT"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "quote": {
+            "breakup": [
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "30"
+                },
+                "title": "BASE_FARE"
+              },
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "116"
+                },
+                "title": "DISTANCE_FARE"
+              }
+            ],
+            "price": {
+              "currency": "INR",
+              "value": "146"
+            },
+            "ttl": "PT30S"
+          },
+          "status": "ACTIVE",
+          "created_at": "2023-03-23T04:48:34.53Z",
+          "updated_at": "2025-12-02T08:49:08.792Z"
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "domain": "ONDC:TRV10",
+        "action": "track",
+        "location": {
+          "country": {
+            "code": "IND"
+          },
+          "city": {
+            "code": "std:044"
+          }
+        },
+        "version": "2.1.0",
+        "bap_id": "preprod.ftdev.in",
+        "bap_uri": "https://preprod.ftdev.in",
+        "bpp_id": "workbench.ondc.tech",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "message_id": "ca38c041-bbdd-43c3-bfa0-a66f8eaca10a",
+        "timestamp": "2025-12-02T08:49:35.433Z",
+        "ttl": "PT30S"
+      },
+      "message": {
+        "order_id": "io5sl9penr"
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "Signature keyId=\"preprod.ftdev.in|a2f9c68b-4f7c-412b-b3d3-76abf9d724c7|ed25519\",algorithm=\"ed25519\",created=\"1764665375\",expires=\"1764668975\",headers=\"(created) (expires) digest\",signature=\"4Ni3iH1otd1RBHCO5J4dwogovg7kU3V3DVcB5pLJcTh0FhaOKCbSk94I6WAlg2ryupv4N6XTXlHZN9O6HfQzAQ==\""
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_track",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "ca38c041-bbdd-43c3-bfa0-a66f8eaca10a",
+        "timestamp": "2025-12-02T08:49:35.832Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "tracking": {
+          "status": "active",
+          "location": {
+            "gps": "28.620976, 77.046732",
+            "updated_at": "2025-12-02T08:49:35.832Z"
+          }
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_status",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "f946704e-db3a-45e3-ab5f-608f128df1cd",
+        "timestamp": "2025-12-02T08:49:36.859Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "order": {
+          "tags": [
+            {
+              "descriptor": {
+                "name": "BAP Terms of Engagement",
+                "code": "BAP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_CODE"
+                  },
+                  "value": "XXXXXXXX"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                  },
+                  "value": "xxxxxxxxxxxxxx"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_VIRTUAL_PAYMENT_ADDRESS"
+                  },
+                  "value": "9988199772@okicic"
+                }
+              ]
+            },
+            {
+              "descriptor": {
+                "name": "BPP Terms of Engagement",
+                "code": "BPP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                }
+              ]
+            }
+          ],
+          "cancellation_terms": [
+            {
+              "cancellation_fee": {
+                "percentage": "0"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ASSIGNED"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "30"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ENROUTE_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "50"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ARRIVED_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "percentage": "100"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_STARTED"
+                }
+              },
+              "reason_required": true
+            }
+          ],
+          "fulfillments": [
+            {
+              "customer": {
+                "contact": {
+                  "phone": "9790119776"
+                },
+                "person": {
+                  "name": "test"
+                }
+              },
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START"
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END"
+                }
+              ],
+              "type": "SELF_PICKUP",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW",
+                "registration": "DL01AB1234"
+              },
+              "agent": {
+                "person": {
+                  "name": "Driver Name"
+                },
+                "contact": {
+                  "phone": "9876543210"
+                }
+              },
+              "state": {
+                "descriptor": {
+                  "code": "RIDE_ENROUTE_PICKUP"
+                }
+              }
+            }
+          ],
+          "id": "io5sl9penr",
+          "items": [
+            {
+              "descriptor": {
+                "code": "RIDE",
+                "name": "Auto Ride"
+              },
+              "category_ids": [
+                "198392"
+              ],
+              "fulfillment_ids": [
+                "F1"
+              ],
+              "id": "I1",
+              "location_ids": [
+                "L1",
+                "L3"
+              ],
+              "price": {
+                "currency": "INR",
+                "maximum_value": "176",
+                "minimum_value": "136",
+                "value": "146"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "FARE_POLICY",
+                    "name": "Daytime Charges"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE"
+                      },
+                      "value": "30"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE_DISTANCE_KM"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PER_KM_CHARGE"
+                      },
+                      "value": "15"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PICKUP_CHARGE"
+                      },
+                      "value": "10"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAITING_CHARGE_PER_MIN"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_CHARGE_MULTIPLIER"
+                      },
+                      "value": "1.5"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_START_TIME"
+                      },
+                      "value": "22:00:00"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_END_TIME"
+                      },
+                      "value": "05:00:00"
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "INFO",
+                    "name": "General Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "DISTANCE_TO_NEAREST_DRIVER_METER"
+                      },
+                      "value": "661"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "ETA_TO_NEAREST_DRIVER_MIN"
+                      },
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "payment_ids": [
+                "u55ctgea05"
+              ]
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "id": "u55ctgea05",
+              "status": "NOT-PAID",
+              "type": "ON-FULFILLMENT"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "quote": {
+            "breakup": [
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "30"
+                },
+                "title": "BASE_FARE"
+              },
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "116"
+                },
+                "title": "DISTANCE_FARE"
+              }
+            ],
+            "price": {
+              "currency": "INR",
+              "value": "146"
+            },
+            "ttl": "PT200S"
+          },
+          "status": "ACTIVE",
+          "created_at": "2025-12-02T08:49:05.184Z",
+          "updated_at": "2025-12-02T08:49:36.861Z"
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_status",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "59ca48a6-3b40-443b-9122-bacdef14fa95",
+        "timestamp": "2025-12-02T08:49:39.920Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "order": {
+          "tags": [
+            {
+              "descriptor": {
+                "name": "BAP Terms of Engagement",
+                "code": "BAP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_CODE"
+                  },
+                  "value": "XXXXXXXX"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                  },
+                  "value": "xxxxxxxxxxxxxx"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_VIRTUAL_PAYMENT_ADDRESS"
+                  },
+                  "value": "9988199772@okicic"
+                }
+              ]
+            },
+            {
+              "descriptor": {
+                "name": "BPP Terms of Engagement",
+                "code": "BPP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                }
+              ]
+            }
+          ],
+          "cancellation_terms": [
+            {
+              "cancellation_fee": {
+                "percentage": "0"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ASSIGNED"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "30"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ENROUTE_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "50"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ARRIVED_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "percentage": "100"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_STARTED"
+                }
+              },
+              "reason_required": true
+            }
+          ],
+          "fulfillments": [
+            {
+              "customer": {
+                "contact": {
+                  "phone": "9790119776"
+                },
+                "person": {
+                  "name": "test"
+                }
+              },
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START"
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END"
+                }
+              ],
+              "type": "SELF_PICKUP",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW",
+                "registration": "DL01AB1234"
+              },
+              "agent": {
+                "person": {
+                  "name": "Driver Name"
+                },
+                "contact": {
+                  "phone": "9876543210"
+                }
+              },
+              "state": {
+                "descriptor": {
+                  "code": "RIDE_ARRIVED_PICKUP"
+                }
+              }
+            }
+          ],
+          "id": "io5sl9penr",
+          "items": [
+            {
+              "descriptor": {
+                "code": "RIDE",
+                "name": "Auto Ride"
+              },
+              "category_ids": [
+                "198392"
+              ],
+              "fulfillment_ids": [
+                "F1"
+              ],
+              "id": "I1",
+              "location_ids": [
+                "L1",
+                "L3"
+              ],
+              "price": {
+                "currency": "INR",
+                "maximum_value": "176",
+                "minimum_value": "136",
+                "value": "146"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "FARE_POLICY",
+                    "name": "Daytime Charges"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE"
+                      },
+                      "value": "30"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE_DISTANCE_KM"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PER_KM_CHARGE"
+                      },
+                      "value": "15"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PICKUP_CHARGE"
+                      },
+                      "value": "10"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAITING_CHARGE_PER_MIN"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_CHARGE_MULTIPLIER"
+                      },
+                      "value": "1.5"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_START_TIME"
+                      },
+                      "value": "22:00:00"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_END_TIME"
+                      },
+                      "value": "05:00:00"
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "INFO",
+                    "name": "General Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "DISTANCE_TO_NEAREST_DRIVER_METER"
+                      },
+                      "value": "661"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "ETA_TO_NEAREST_DRIVER_MIN"
+                      },
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "payment_ids": [
+                "u55ctgea05"
+              ]
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "id": "u55ctgea05",
+              "status": "NOT-PAID",
+              "type": "ON-FULFILLMENT"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "quote": {
+            "breakup": [
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "30"
+                },
+                "title": "BASE_FARE"
+              },
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "116"
+                },
+                "title": "DISTANCE_FARE"
+              }
+            ],
+            "price": {
+              "currency": "INR",
+              "value": "146"
+            },
+            "ttl": "PT200S"
+          },
+          "status": "ACTIVE",
+          "created_at": "2025-12-02T08:49:05.184Z",
+          "updated_at": "2025-12-02T08:49:39.923Z"
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_status",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "70a329c3-2674-4ee9-9847-1862163b6cbb",
+        "timestamp": "2025-12-02T08:49:43.133Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "order": {
+          "tags": [
+            {
+              "descriptor": {
+                "name": "BAP Terms of Engagement",
+                "code": "BAP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_CODE"
+                  },
+                  "value": "XXXXXXXX"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                  },
+                  "value": "xxxxxxxxxxxxxx"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_VIRTUAL_PAYMENT_ADDRESS"
+                  },
+                  "value": "9988199772@okicic"
+                }
+              ]
+            },
+            {
+              "descriptor": {
+                "name": "BPP Terms of Engagement",
+                "code": "BPP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                }
+              ]
+            }
+          ],
+          "cancellation_terms": [
+            {
+              "cancellation_fee": {
+                "percentage": "0"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ASSIGNED"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "30"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ENROUTE_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "50"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ARRIVED_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "percentage": "100"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_STARTED"
+                }
+              },
+              "reason_required": true
+            }
+          ],
+          "fulfillments": [
+            {
+              "customer": {
+                "contact": {
+                  "phone": "9790119776"
+                },
+                "person": {
+                  "name": "test"
+                }
+              },
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START"
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END"
+                }
+              ],
+              "type": "SELF_PICKUP",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW",
+                "registration": "DL01AB1234"
+              },
+              "agent": {
+                "person": {
+                  "name": "Driver Name"
+                },
+                "contact": {
+                  "phone": "9876543210"
+                }
+              },
+              "state": {
+                "descriptor": {
+                  "code": "RIDE_STARTED"
+                }
+              }
+            }
+          ],
+          "id": "io5sl9penr",
+          "items": [
+            {
+              "descriptor": {
+                "code": "RIDE",
+                "name": "Auto Ride"
+              },
+              "category_ids": [
+                "198392"
+              ],
+              "fulfillment_ids": [
+                "F1"
+              ],
+              "id": "I1",
+              "location_ids": [
+                "L1",
+                "L3"
+              ],
+              "price": {
+                "currency": "INR",
+                "maximum_value": "176",
+                "minimum_value": "136",
+                "value": "146"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "FARE_POLICY",
+                    "name": "Daytime Charges"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE"
+                      },
+                      "value": "30"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE_DISTANCE_KM"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PER_KM_CHARGE"
+                      },
+                      "value": "15"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PICKUP_CHARGE"
+                      },
+                      "value": "10"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAITING_CHARGE_PER_MIN"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_CHARGE_MULTIPLIER"
+                      },
+                      "value": "1.5"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_START_TIME"
+                      },
+                      "value": "22:00:00"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_END_TIME"
+                      },
+                      "value": "05:00:00"
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "INFO",
+                    "name": "General Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "DISTANCE_TO_NEAREST_DRIVER_METER"
+                      },
+                      "value": "661"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "ETA_TO_NEAREST_DRIVER_MIN"
+                      },
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "payment_ids": [
+                "u55ctgea05"
+              ]
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "id": "u55ctgea05",
+              "status": "NOT-PAID",
+              "type": "ON-FULFILLMENT"
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "quote": {
+            "breakup": [
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "30"
+                },
+                "title": "BASE_FARE"
+              },
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "116"
+                },
+                "title": "DISTANCE_FARE"
+              }
+            ],
+            "price": {
+              "currency": "INR",
+              "value": "146"
+            },
+            "ttl": "PT200S"
+          },
+          "status": "ACTIVE",
+          "created_at": "2025-12-02T08:49:05.184Z",
+          "updated_at": "2025-12-02T08:49:43.134Z"
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  },
+  {
+    "req": {
+      "context": {
+        "domain": "ONDC:TRV10",
+        "action": "status",
+        "location": {
+          "country": {
+            "code": "IND"
+          },
+          "city": {
+            "code": "std:044"
+          }
+        },
+        "version": "2.1.0",
+        "bap_id": "preprod.ftdev.in",
+        "bap_uri": "https://preprod.ftdev.in",
+        "bpp_id": "workbench.ondc.tech",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "message_id": "a50cba1a-b0d5-41cd-9ad4-6fe33c905490",
+        "timestamp": "2025-12-02T08:50:05.452Z",
+        "ttl": "PT30S"
+      },
+      "message": {
+        "order_id": "io5sl9penr"
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "Signature keyId=\"preprod.ftdev.in|a2f9c68b-4f7c-412b-b3d3-76abf9d724c7|ed25519\",algorithm=\"ed25519\",created=\"1764665405\",expires=\"1764669005\",headers=\"(created) (expires) digest\",signature=\"31SFRVitmKLIkKYlC5kgyx7Hps1U3Trb9NpQniPP/3t3okqxIjHQ06tmyDBMXu5ww/aipV+CyZxGCYhz0NYKCg==\""
+  },
+  {
+    "req": {
+      "context": {
+        "action": "on_status",
+        "bap_id": "dev-automation.ondc.org",
+        "bap_uri": "https://preprod.ftdev.in",
+        "domain": "ONDC:TRV10",
+        "location": {
+          "city": {
+            "code": "std:011"
+          },
+          "country": {
+            "code": "IND"
+          }
+        },
+        "message_id": "a50cba1a-b0d5-41cd-9ad4-6fe33c905490",
+        "timestamp": "2025-12-02T08:50:05.572Z",
+        "transaction_id": "e968865f-6b94-4650-856f-93e1d2ed8587",
+        "ttl": "PT30S",
+        "version": "2.1.0",
+        "bpp_id": "mock.workbench.ondc",
+        "bpp_uri": "https://workbench.ondc.tech/api-service/ONDC:TRV10/2.1.0/seller"
+      },
+      "message": {
+        "order": {
+          "tags": [
+            {
+              "descriptor": {
+                "name": "BAP Terms of Engagement",
+                "code": "BAP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bap.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_CODE"
+                  },
+                  "value": "XXXXXXXX"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                  },
+                  "value": "xxxxxxxxxxxxxx"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_VIRTUAL_PAYMENT_ADDRESS"
+                  },
+                  "value": "9988199772@okicic"
+                }
+              ]
+            },
+            {
+              "descriptor": {
+                "name": "BPP Terms of Engagement",
+                "code": "BPP_TERMS"
+              },
+              "display": false,
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                  },
+                  "value": "1"
+                },
+                {
+                  "descriptor": {
+                    "code": "DELAY_INTEREST"
+                  },
+                  "value": "5"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_TYPE"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_WINDOW"
+                  },
+                  "value": "PT60M"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_BASIS"
+                  },
+                  "value": "DELIVERY"
+                },
+                {
+                  "descriptor": {
+                    "code": "MANDATORY_ARBITRATION"
+                  },
+                  "value": "true"
+                },
+                {
+                  "descriptor": {
+                    "code": "COURT_JURISDICTION"
+                  },
+                  "value": "New Delhi"
+                },
+                {
+                  "descriptor": {
+                    "code": "STATIC_TERMS"
+                  },
+                  "value": "https://example-test-bpp.com/static-terms.txt"
+                },
+                {
+                  "descriptor": {
+                    "code": "SETTLEMENT_AMOUNT"
+                  },
+                  "value": "1.46"
+                }
+              ]
+            }
+          ],
+          "cancellation_terms": [
+            {
+              "cancellation_fee": {
+                "percentage": "0"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ASSIGNED"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "30"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ENROUTE_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "amount": {
+                  "currency": "INR",
+                  "value": "50"
+                }
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_ARRIVED_PICKUP"
+                }
+              },
+              "reason_required": true
+            },
+            {
+              "cancellation_fee": {
+                "percentage": "100"
+              },
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "RIDE_STARTED"
+                }
+              },
+              "reason_required": true
+            }
+          ],
+          "fulfillments": [
+            {
+              "customer": {
+                "contact": {
+                  "phone": "9790119776"
+                },
+                "person": {
+                  "name": "test"
+                }
+              },
+              "id": "F1",
+              "stops": [
+                {
+                  "location": {
+                    "gps": "13.0516003,80.2175061"
+                  },
+                  "type": "START"
+                },
+                {
+                  "location": {
+                    "gps": "12.9811,80.1596"
+                  },
+                  "type": "END"
+                }
+              ],
+              "type": "SELF_PICKUP",
+              "vehicle": {
+                "category": "AUTO_RICKSHAW",
+                "variant": "AUTO_RICKSHAW",
+                "registration": "DL01AB1234"
+              },
+              "agent": {
+                "person": {
+                  "name": "Driver Name"
+                },
+                "contact": {
+                  "phone": "9876543210"
+                }
+              },
+              "state": {
+                "descriptor": {
+                  "code": "RIDE_ENDED"
+                }
+              }
+            }
+          ],
+          "id": "io5sl9penr",
+          "items": [
+            {
+              "descriptor": {
+                "code": "RIDE",
+                "name": "Auto Ride"
+              },
+              "category_ids": [
+                "198392"
+              ],
+              "fulfillment_ids": [
+                "F1"
+              ],
+              "id": "I1",
+              "location_ids": [
+                "L1",
+                "L3"
+              ],
+              "price": {
+                "currency": "INR",
+                "maximum_value": "176",
+                "minimum_value": "136",
+                "value": "146"
+              },
+              "tags": [
+                {
+                  "descriptor": {
+                    "code": "FARE_POLICY",
+                    "name": "Daytime Charges"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE"
+                      },
+                      "value": "30"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "MIN_FARE_DISTANCE_KM"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PER_KM_CHARGE"
+                      },
+                      "value": "15"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "PICKUP_CHARGE"
+                      },
+                      "value": "10"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "WAITING_CHARGE_PER_MIN"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_CHARGE_MULTIPLIER"
+                      },
+                      "value": "1.5"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_START_TIME"
+                      },
+                      "value": "22:00:00"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "NIGHT_SHIFT_END_TIME"
+                      },
+                      "value": "05:00:00"
+                    }
+                  ]
+                },
+                {
+                  "descriptor": {
+                    "code": "INFO",
+                    "name": "General Information"
+                  },
+                  "display": true,
+                  "list": [
+                    {
+                      "descriptor": {
+                        "code": "DISTANCE_TO_NEAREST_DRIVER_METER"
+                      },
+                      "value": "661"
+                    },
+                    {
+                      "descriptor": {
+                        "code": "ETA_TO_NEAREST_DRIVER_MIN"
+                      },
+                      "value": "3"
+                    }
+                  ]
+                }
+              ],
+              "payment_ids": [
+                "u55ctgea05"
+              ]
+            }
+          ],
+          "payments": [
+            {
+              "collected_by": "BPP",
+              "id": "u55ctgea05",
+              "status": "PAID",
+              "type": "ON-FULFILLMENT",
+              "params": {
+                "amount": "146",
+                "transaction_id": "atvtkg1uq3l"
+              }
+            }
+          ],
+          "provider": {
+            "id": "P1"
+          },
+          "quote": {
+            "breakup": [
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "30"
+                },
+                "title": "BASE_FARE"
+              },
+              {
+                "price": {
+                  "currency": "INR",
+                  "value": "116"
+                },
+                "title": "DISTANCE_FARE"
+              }
+            ],
+            "price": {
+              "currency": "INR",
+              "value": "146"
+            },
+            "ttl": "PT200S"
+          },
+          "status": "COMPLETE",
+          "created_at": "2025-12-02T08:49:05.184Z",
+          "updated_at": "2025-12-02T08:50:05.574Z"
+        }
+      }
+    },
+    "res": {
+      "response": {
+        "message": {
+          "ack": {
+            "status": "ACK"
+          }
+        }
+      }
+    },
+    "signature": "no-auth"
+  }
+]
