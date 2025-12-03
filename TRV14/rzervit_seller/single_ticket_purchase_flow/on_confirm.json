@@ -1,0 +1,513 @@
+{
+  "context": {
+    "action": "on_confirm",
+    "bap_id": "ondc.preprod.highwaydelite.com",
+    "bap_uri": "https://ondc.preprod.highwaydelite.com/trv14",
+    "bpp_id": "ondc.preprod.rzervit.com",
+    "bpp_uri": "https://ondc.preprod.rzervit.com/trv14/seller",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:040" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "a003d229-c744-415a-905f-12ef3320b92e",
+    "timestamp": "2025-11-10T04:50:08.523Z",
+    "transaction_id": "da8e6dae-1b5a-444a-9b7b-8baa0d3e5f45",
+    "ttl": "PT30S",
+    "version": "2.0.0"
+  },
+  "message": {
+    "order": {
+      "billing": {
+        "email": "poorneshchena29@gmail.com",
+        "name": "Poornesh Chenna",
+        "phone": "+91-9392250801"
+      },
+      "cancellation_terms": [
+        {
+          "cancel_by": { "duration": "P1D", "label": "DURATION" },
+          "cancellation_eligible": true,
+          "cancellation_fee": { "percentage": "0" },
+          "fulfillment_state": { "descriptor": { "code": "CONFIRMED" } }
+        }
+      ],
+      "created_at": "2025-11-10T04:50:08.523Z",
+      "fulfillments": [
+        {
+          "agent": {
+            "organization": {
+              "contact": {
+                "email": "poorneshchenna29@gmail.com",
+                "phone": "9392250800"
+              }
+            }
+          },
+          "id": "019a196b-3655-73e4-a893-4c6e7f3fbeda",
+          "state": { "descriptor": { "code": "CONFIRMED" } },
+          "stops": [
+            {
+              "authorization": {
+                "status": "UNCLAIMED",
+                "token": "NDAwY2I4MGItYTE0Mi00YjU4LTkyYTUtZGViYzY0NGUzNTcx",
+                "type": "QR",
+                "valid_to": "2025-11-11T12:45:00.000Z"
+              },
+              "time": {
+                "range": {
+                  "end": "2025-11-11T12:45:00.000Z",
+                  "start": "2025-11-11T10:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ],
+          "type": "VISIT",
+          "vehicle": { "category": "SITE" }
+        },
+        {
+          "agent": {
+            "organization": {
+              "contact": {
+                "email": "poorneshchenna29@gmail.com",
+                "phone": "9392250800"
+              }
+            }
+          },
+          "id": "019a196b-3656-7ab4-9664-388c27e7848d",
+          "state": { "descriptor": { "code": "CONFIRMED" } },
+          "stops": [
+            {
+              "time": {
+                "range": {
+                  "end": "2025-11-11T12:45:00.000Z",
+                  "start": "2025-11-11T10:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ],
+          "type": "VISIT",
+          "vehicle": { "category": "SITE" }
+        },
+        {
+          "agent": {
+            "organization": {
+              "contact": {
+                "email": "poorneshchenna29@gmail.com",
+                "phone": "9392250800"
+              }
+            }
+          },
+          "id": "019a196b-c915-70a0-abf2-1f196f42ad9d",
+          "state": { "descriptor": { "code": "CONFIRMED" } },
+          "stops": [
+            {
+              "time": {
+                "range": {
+                  "end": "2025-11-11T14:45:00.000Z",
+                  "start": "2025-11-11T14:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ],
+          "type": "VISIT",
+          "vehicle": { "category": "SITE" }
+        }
+      ],
+      "id": "400cb80b-a142-4b58-92a5-debc644e3571",
+      "items": [
+        {
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ABSTRACT",
+            "images": [
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/3122522f-dba9-43aa-aa57-ad5d0926b0ab"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/ec9aa5cb-0d30-4dfd-8247-733ca6623f54"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/c6df476c-b12f-4c45-91b3-a630dcc2a494"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/96f298df-b713-4b23-8c42-4924fc5f1aae"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/ef676822-22f6-46d1-815d-07964da4b912"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/33ca93e3-3816-475c-8486-caa019630aac"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/58b5667d-0c31-4170-a434-d97d34d23f2b"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/00e63da2-be01-43a3-82ac-d5e95e9fa87e"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/d6c7548d-2c32-4743-9dda-eb1459b748a1"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/d3b5cef0-9898-49d9-8d7f-2aa412f670f3"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/1dc79ed7-0858-4335-b9de-31558dc008ad"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/4be54020-4285-4d17-908b-1f4f6447337d"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/66cd89fd-09ee-422e-9ec9-bf2eb7a18d7c"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/27ec8172-586e-46f4-82a5-8c3620892948"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/bb5fdfa6-cd10-4bce-939c-ac0dea57d80f"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/0318d0fe-b4a5-4b92-a031-f3d6f56a87ec"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/51848c8a-a5d7-4a02-9ead-2aad89a51ba2"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/984c1b3f-2533-41d8-87cc-238d28ef3bc5"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/dfe1cbdd-4d28-4132-8616-160d31963b29"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/6f2c7530-38f3-4d50-afa1-dbd69336051e"
+              }
+            ],
+            "long_desc": "The Taj Mahal was designated as a UNESCO World Heritage Site in 1983 for being \"the jewel of Islamic art in India and one of the universally admired masterpieces of the world's heritage\". The Taj Mahal was designated as a UNESCO World Heritage Site in 1983 for being \"the jewel of Islamic art in India and one of the universally admired masterpieces of the world's heritage\".",
+            "name": "Taj mahal asdf adft",
+            "short_desc": "The Taj Mahal was designated as a UNESCO World Heritage Site in 1983 for being \""
+          },
+          "id": "0199be14-94f1-734d-92dc-d49c779c6815",
+          "location_ids": ["0199be1a-291c-77c1-8ac6-f74cfc7b9e2f"],
+          "tags": [
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        },
+        {
+          "cancellationTerms": [
+            {
+              "cancel_by": { "duration": "P1D", "label": "DURATION" },
+              "cancellation_eligible": true,
+              "cancellation_fee": { "percentage": "0" },
+              "fulfillment_state": {
+                "descriptor": { "code": "CONFIRMED" }
+              }
+            }
+          ],
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ABSTRACT",
+            "images": [],
+            "name": "Walking Tou",
+            "short_desc": "The Taj Mahal was designated as a UNESCO World Heritage Site in 1983 for being \"the jewel of Islamic art in India and one of the universally admired masterpieces of the world's heritage\"."
+          },
+          "fulfillment_ids": [
+            "019a196b-3655-73e4-a893-4c6e7f3fbeda",
+            "019a196b-3656-7ab4-9664-388c27e7848d"
+          ],
+          "id": "0199be1c-1ca2-7feb-8612-ea8b8b5bfa0e",
+          "location_ids": ["0199be1a-291c-77c1-8ac6-f74cfc7b9e2f"],
+          "parent_item_id": "0199be14-94f1-734d-92dc-d49c779c6815",
+          "tags": [
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        },
+        {
+          "cancellationTerms": [
+            {
+              "cancel_by": { "duration": "PT0S", "label": "DURATION" },
+              "cancellation_eligible": false,
+              "cancellation_fee": { "percentage": "0" },
+              "fulfillment_state": {
+                "descriptor": { "code": "CONFIRMED" }
+              }
+            }
+          ],
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ABSTRACT",
+            "images": [],
+            "name": "asd",
+            "short_desc": "123"
+          },
+          "fulfillment_ids": ["019a196b-c915-70a0-abf2-1f196f42ad9d"],
+          "id": "0199d21d-af9e-7d17-9edb-02664f05726e",
+          "location_ids": ["0199be1a-291c-77c1-8ac6-f74cfc7b9e2f"],
+          "parent_item_id": "0199be14-94f1-734d-92dc-d49c779c6815",
+          "tags": [
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        },
+        {
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ENTRY_PASS",
+            "images": [],
+            "name": "Adult"
+          },
+          "id": "0199be1c-4270-7a86-b83b-7acaf6e5b665_30.00_200",
+          "location_ids": ["0199be1a-291c-77c1-8ac6-f74cfc7b9e2f"],
+          "parent_item_id": "0199be1c-1ca2-7feb-8612-ea8b8b5bfa0e",
+          "price": { "currency": "INR", "value": "30" },
+          "quantity": { "selected": { "count": 1 } },
+          "tags": [
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        },
+        {
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ENTRY_PASS",
+            "images": [],
+            "name": "Child"
+          },
+          "id": "0199be1c-5521-76e4-ace5-7e570a501950_30.00_200",
+          "location_ids": ["0199be1a-291c-77c1-8ac6-f74cfc7b9e2f"],
+          "parent_item_id": "0199be1c-1ca2-7feb-8612-ea8b8b5bfa0e",
+          "price": { "currency": "INR", "value": "30" },
+          "quantity": { "selected": { "count": 1 } },
+          "tags": [
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        },
+        {
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ENTRY_PASS",
+            "images": [],
+            "name": "Adult"
+          },
+          "id": "0199d21d-e0c3-7552-8cbf-c3765d3137f4_40.00_300",
+          "location_ids": ["0199be1a-291c-77c1-8ac6-f74cfc7b9e2f"],
+          "parent_item_id": "0199d21d-af9e-7d17-9edb-02664f05726e",
+          "price": { "currency": "INR", "value": "40" },
+          "quantity": { "selected": { "count": 1 } },
+          "tags": [
+            {
+              "descriptor": { "code": "MIN_AGE" },
+              "list": [{ "value": "1" }]
+            },
+            {
+              "descriptor": { "code": "MAX_AGE" },
+              "list": [{ "value": "2" }]
+            },
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        }
+      ],
+      "payments": [
+        {
+          "collected_by": "BAP",
+          "id": "a9730730-2b0a-4cff-bdb2-84b7834a33fd",
+          "params": {
+            "amount": "132.00",
+            "currency": "INR",
+            "transaction_id": "HDENTRYPASS0000001608"
+          },
+          "status": "PAID",
+          "type": "PRE-ORDER"
+        }
+      ],
+      "provider": {
+        "descriptor": {
+          "images": [
+            {
+              "size_type": "md",
+              "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/"
+            }
+          ],
+          "name": "paris tours"
+        },
+        "id": "RZ6C8028",
+        "locations": [
+          {
+            "descriptor": { "name": "Hyderabad", "short_desc": "agra " },
+            "gps": "27.167869,78.050761",
+            "id": "0199be1a-291c-77c1-8ac6-f74cfc7b9e2f",
+            "rating": "5"
+          }
+        ]
+      },
+      "quote": {
+        "breakup": [
+          {
+            "item": {
+              "id": "0199be1c-4270-7a86-b83b-7acaf6e5b665",
+              "price": { "currency": "INR", "value": "30" },
+              "quantity": { "selected": { "count": 1 } }
+            },
+            "price": { "currency": "INR", "value": "30.00" },
+            "title": "BASE_PRICE"
+          },
+          {
+            "item": {
+              "id": "0199be1c-5521-76e4-ace5-7e570a501950",
+              "price": { "currency": "INR", "value": "30" },
+              "quantity": { "selected": { "count": 1 } }
+            },
+            "price": { "currency": "INR", "value": "30.00" },
+            "title": "BASE_PRICE"
+          },
+          {
+            "item": {
+              "id": "0199d21d-e0c3-7552-8cbf-c3765d3137f4",
+              "price": { "currency": "INR", "value": "40" },
+              "quantity": { "selected": { "count": 1 } }
+            },
+            "price": { "currency": "INR", "value": "40.00" },
+            "title": "BASE_PRICE"
+          },
+          {
+            "price": { "currency": "INR", "value": "32" },
+            "title": "TAX"
+          }
+        ],
+        "price": { "currency": "INR", "value": "132.00" }
+      },
+      "replacement_terms": [
+        {
+          "external_ref": {
+            "mimetype": "text/html",
+            "url": "https://api.unreserved-entry-pass.com/beckn/replacement.html"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "tags": [
+        {
+          "descriptor": {
+            "code": "BAP_TERMS",
+            "name": "BAP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_PERCENTAGE" },
+              "value": "1"
+            },
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_TYPE" },
+              "value": "percent"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_WINDOW" },
+              "value": "P30D"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BASIS" },
+              "value": "INVOICE_RECEIPT"
+            },
+            {
+              "descriptor": { "code": "STATIC_TERMS" },
+              "value": "https://api.example-bap.com/booking/terms"
+            }
+          ]
+        },
+        {
+          "descriptor": {
+            "code": "BPP_TERMS",
+            "name": "BPP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_PERCENTAGE" },
+              "value": "1"
+            },
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_TYPE" },
+              "value": "percent"
+            },
+            {
+              "descriptor": { "code": "STATIC_TERMS" },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": { "code": "MANDATORY_ARBITRATION" },
+              "value": "true"
+            },
+            {
+              "descriptor": { "code": "COURT_JURISDICTION" },
+              "value": "New Delhi"
+            },
+            {
+              "descriptor": { "code": "DELAY_INTEREST" },
+              "value": "2.5"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_AMOUNT" },
+              "value": "130.68 INR"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_TYPE" },
+              "value": "NEFT"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BANK_CODE" },
+              "value": "SBIN000001"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER" },
+              "value": "101010101010"
+            }
+          ]
+        }
+      ],
+      "updated_at": "2025-11-10T04:50:08.523Z"
+    }
+  }
+}

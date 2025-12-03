@@ -1,0 +1,1118 @@
+{
+  "context": {
+    "action": "on_search",
+    "bap_id": "ondc.preprod.rzervit.com",
+    "bap_uri": "https://ondc.preprod.rzervit.com/trv14",
+    "bpp_id": "ondc.preprod.highwaydelite.com",
+    "bpp_uri": "https://ondc.preprod.highwaydelite.com/trv14/seller",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:080" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "245eee20-5f59-4379-9f00-5ad352fe6aa4",
+    "timestamp": "2025-11-27T06:27:55.355Z",
+    "transaction_id": "826d7ca9-e8f1-442f-a919-f17747fadec0",
+    "ttl": "PT30S",
+    "version": "2.0.0"
+  },
+  "message": {
+    "catalog": {
+      "descriptor": {
+        "images": [
+          {
+            "size_type": "xs",
+            "url": "https://rzervit.com/assets/logo-Bme4RQLV.png"
+          }
+        ],
+        "long_desc": "Online ticket booking service",
+        "name": "Rzervit"
+      },
+      "providers": [
+        {
+          "categories": [
+            {
+              "descriptor": {
+                "code": "CULTURE_HERITAGE",
+                "name": "Culture & Heritage"
+              },
+              "id": "fc688846-1feb-4bf2-970a-036e4c2acbc7"
+            }
+          ],
+          "descriptor": {
+            "images": [
+              {
+                "size_type": "xs",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/0b00f625-28a1-4afa-9529-d1f82612ed55"
+              }
+            ],
+            "name": "paris tours",
+            "short_desc": "asdfasdsasdf"
+          },
+          "fulfillments": [
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05c-7d99-ab53-0bc88495f784",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-27T06:30:00.000Z",
+                      "start": "2025-11-27T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05e-7111-9460-a230f93709d7",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-27T06:30:00.000Z",
+                      "start": "2025-11-27T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e061-7b0d-8952-0af80bf84569",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-27T06:30:00.000Z",
+                      "start": "2025-11-27T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e064-7e39-8a3c-a0c41c0d5e03",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-27T06:30:00.000Z",
+                      "start": "2025-11-27T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e064-7e39-8a3c-a0c598bb06ff",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-27T14:30:00.000Z",
+                      "start": "2025-11-27T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05e-7111-9460-a2314371def8",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-27T14:30:00.000Z",
+                      "start": "2025-11-27T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05c-7d99-ab53-0bc91068fadf",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-27T14:30:00.000Z",
+                      "start": "2025-11-27T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e061-7b0d-8952-0af99bc7172c",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-27T14:30:00.000Z",
+                      "start": "2025-11-27T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05c-7d99-ab53-0bca8985ca8d",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-28T06:30:00.000Z",
+                      "start": "2025-11-28T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e064-7e39-8a3c-a0c6698a3062",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-28T06:30:00.000Z",
+                      "start": "2025-11-28T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05e-7111-9460-a232491cacce",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-28T06:30:00.000Z",
+                      "start": "2025-11-28T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e061-7b0d-8952-0afa59a81082",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-28T06:30:00.000Z",
+                      "start": "2025-11-28T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05c-7d99-ab53-0bcb6caec01f",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-28T14:30:00.000Z",
+                      "start": "2025-11-28T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05e-7111-9460-a23341e7ef5b",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-28T14:30:00.000Z",
+                      "start": "2025-11-28T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e061-7b0d-8952-0afb1fca3a6d",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-28T14:30:00.000Z",
+                      "start": "2025-11-28T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e064-7e39-8a3c-a0c7b4f2ede1",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-28T14:30:00.000Z",
+                      "start": "2025-11-28T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e064-7e39-8a3c-a0c877c6a3bb",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-29T06:30:00.000Z",
+                      "start": "2025-11-29T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e061-7b0d-8952-0afc5f737656",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-29T06:30:00.000Z",
+                      "start": "2025-11-29T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05e-7111-9460-a2344cb3bfdd",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-29T06:30:00.000Z",
+                      "start": "2025-11-29T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05c-7d99-ab53-0bcc825d8366",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-29T06:30:00.000Z",
+                      "start": "2025-11-29T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e064-7e39-8a3c-a0c98bea935f",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-29T14:30:00.000Z",
+                      "start": "2025-11-29T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e061-7b0d-8952-0afd78f9c6ac",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-29T14:30:00.000Z",
+                      "start": "2025-11-29T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05e-7111-9460-a235d6992ac4",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-29T14:30:00.000Z",
+                      "start": "2025-11-29T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05c-7d99-ab53-0bcd2eaa2d53",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-29T14:30:00.000Z",
+                      "start": "2025-11-29T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e064-7e39-8a3c-a0ca45aacbc1",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-30T06:30:00.000Z",
+                      "start": "2025-11-30T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05c-7d99-ab53-0bce455cb04f",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-30T06:30:00.000Z",
+                      "start": "2025-11-30T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e061-7b0d-8952-0afe232eb910",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-30T06:30:00.000Z",
+                      "start": "2025-11-30T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05e-7111-9460-a23693343160",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-30T06:30:00.000Z",
+                      "start": "2025-11-30T02:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05e-7111-9460-a2378e0bf4c4",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-30T14:30:00.000Z",
+                      "start": "2025-11-30T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e061-7b0d-8952-0aff1b8dd489",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-30T14:30:00.000Z",
+                      "start": "2025-11-30T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e064-7e39-8a3c-a0cb258ec384",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-30T14:30:00.000Z",
+                      "start": "2025-11-30T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            },
+            {
+              "agent": {
+                "organization": {
+                  "contact": {
+                    "email": "kanishk@gmail.com",
+                    "phone": "8925350588"
+                  }
+                }
+              },
+              "id": "019a95cf-e05c-7d99-ab53-0bcf3f0174d4",
+              "stops": [
+                {
+                  "instructions": {
+                    "additional_desc": {
+                      "content_type": "text/plain",
+                      "url": "https://api.unreserved-entry-pass.com/sites/additional-info"
+                    }
+                  },
+                  "time": {
+                    "range": {
+                      "end": "2025-11-30T14:30:00.000Z",
+                      "start": "2025-11-30T06:30:00.000Z"
+                    }
+                  },
+                  "type": "START"
+                }
+              ],
+              "type": "VISIT",
+              "vehicle": { "category": "SITE" }
+            }
+          ],
+          "id": "RZC3C3B0",
+          "locations": [
+            {
+              "descriptor": {
+                "images": [
+                  {
+                    "size_type": "md",
+                    "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/undefined"
+                  }
+                ],
+                "name": "Bengaluru",
+                "short_desc": "Test 2"
+              },
+              "gps": "12.96457333768592,77.58395626441552",
+              "id": "01993895-da3b-7755-971a-22b6a42241bc",
+              "rating": "5"
+            }
+          ],
+          "payments": [{ "collected_by": "BAP" }],
+          "time": {
+            "range": {
+              "end": "2025-11-27T23:59:59.999Z",
+              "start": "2025-11-27T00:00:00.000Z"
+            }
+          }
+        }
+      ],
+      "tags": [
+        {
+          "descriptor": {
+            "code": "BAP_TERMS",
+            "name": "BAP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_PERCENTAGE" },
+              "value": "1"
+            },
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_TYPE" },
+              "value": "percent"
+            },
+            {
+              "descriptor": { "code": "STATIC_TERMS" },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BASIS" },
+              "value": "INVOICE_RECEIPT"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_WINDOW" },
+              "value": "P30D"
+            }
+          ]
+        },
+        {
+          "descriptor": {
+            "code": "BPP_TERMS",
+            "name": "BPP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_PERCENTAGE" },
+              "value": "1"
+            },
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_TYPE" },
+              "value": "percent"
+            },
+            {
+              "descriptor": { "code": "STATIC_TERMS" },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": { "code": "MANDATORY_ARBITRATION" },
+              "value": "true"
+            },
+            {
+              "descriptor": { "code": "COURT_JURISDICTION" },
+              "value": "std:011"
+            },
+            {
+              "descriptor": { "code": "DELAY_INTEREST" },
+              "value": "2.5 %"
+            }
+          ]
+        },
+        {
+          "descriptor": { "code": "PAGINATION" },
+          "display": true,
+          "list": [
+            {
+              "descriptor": { "code": "PAGINATION_ID" },
+              "value": "93c0ab2c-d08c-4931-8723-20e9df270725"
+            },
+            { "descriptor": { "code": "MAX_PAGE_NUMBER" }, "value": "1" }
+          ]
+        }
+      ]
+    }
+  }
+}

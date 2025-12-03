@@ -1,0 +1,23 @@
+{
+  "context": {
+    "action": "on_cancel",
+    "bap_id": "ondc.preprod.highwaydelite.com",
+    "bap_uri": "https://ondc.preprod.highwaydelite.com/trv14",
+    "bpp_id": "ondc.preprod.rzervit.com",
+    "bpp_uri": "https://ondc.preprod.rzervit.com/trv14/seller",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:040" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "c3992151-b98b-4405-a836-fb296523ea91",
+    "timestamp": "2025-11-03T12:54:42.697Z",
+    "transaction_id": "c0ee1daa-f0f4-4ebc-8693-d24fc9d46a8a",
+    "ttl": "PT30S",
+    "version": "2.0.0"
+  },
+  "error": {
+    "code": "93207",
+    "message": "Cancellation not possible for the selected item"
+  }
+}

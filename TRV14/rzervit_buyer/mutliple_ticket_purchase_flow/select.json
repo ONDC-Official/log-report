@@ -1,0 +1,66 @@
+{
+  "context": {
+    "action": "select",
+    "bap_id": "ondc.preprod.rzervit.com",
+    "bap_uri": "https://ondc.preprod.rzervit.com/trv14",
+    "bpp_id": "ondc.preprod.highwaydelite.com",
+    "bpp_uri": "https://ondc.preprod.highwaydelite.com/trv14/seller",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:080" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "7009a52f-596b-4873-befc-f0be40463562",
+    "timestamp": "2025-11-28T10:55:13.366Z",
+    "transaction_id": "e78bb830-2ae8-4180-826f-dd4025a39afe",
+    "ttl": "PT30S",
+    "version": "2.0.0"
+  },
+  "message": {
+    "order": {
+      "fulfillments": [
+        {
+          "id": "019a95cf-e05c-7d99-ab53-0bcc825d8366",
+          "stops": [
+            {
+              "time": {
+                "range": {
+                  "end": "2025-11-29T06:30:00.000Z",
+                  "start": "2025-11-29T02:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ]
+        },
+        {
+          "id": "019a95cf-e05e-7111-9460-a2344cb3bfdd",
+          "stops": [
+            {
+              "time": {
+                "range": {
+                  "end": "2025-11-29T06:30:00.000Z",
+                  "start": "2025-11-29T02:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "01993896-6726-7587-914c-862ee73bc49c_122.00_122",
+          "parent_item_id": "01993896-524d-7ddc-8781-07611a5a7057",
+          "quantity": { "selected": { "count": 3 } }
+        },
+        {
+          "id": "019a721e-11c9-7a5f-a907-e116f920d69e_122.00_122",
+          "parent_item_id": "01993896-524d-7ddc-8781-07611a5a7057",
+          "quantity": { "selected": { "count": 4 } }
+        }
+      ],
+      "provider": { "id": "RZC3C3B0" }
+    }
+  }
+}

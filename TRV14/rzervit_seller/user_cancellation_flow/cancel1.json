@@ -1,0 +1,24 @@
+{
+  "context": {
+    "action": "cancel",
+    "bap_id": "ondc.preprod.highwaydelite.com",
+    "bap_uri": "https://ondc.preprod.highwaydelite.com/trv14",
+    "bpp_id": "ondc.preprod.rzervit.com",
+    "bpp_uri": "https://ondc.preprod.rzervit.com/trv14/seller",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:040" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "eaa24a0d-29dd-45e6-bb07-6665ac32d797",
+    "timestamp": "2025-11-03T12:46:44.049Z",
+    "transaction_id": "e5d21de5-727d-4d34-9745-133fe749d681",
+    "ttl": "PT30S",
+    "version": "2.0.0"
+  },
+  "message": {
+    "cancellation_reason_id": "002",
+    "descriptor": { "code": "SOFT_CANCEL", "name": "Visit Cancellation" },
+    "order_id": "52037995-19bd-4ac6-b40c-8547d0157a82"
+  }
+}
