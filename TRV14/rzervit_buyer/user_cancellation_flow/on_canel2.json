@@ -1,0 +1,317 @@
+{
+  "context": {
+    "action": "on_cancel",
+    "bap_id": "ondc.preprod.rzervit.com",
+    "bap_uri": "https://ondc.preprod.rzervit.com/trv14",
+    "bpp_id": "ondc.preprod.highwaydelite.com",
+    "bpp_uri": "https://ondc.preprod.highwaydelite.com/trv14/seller",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:080" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "4814799d-ed67-45c9-9ee8-6db1e79ac840",
+    "timestamp": "2025-11-27T08:00:18.819Z",
+    "transaction_id": "80fa1155-2c4f-4b1c-af16-4b255677c7d7",
+    "ttl": "PT30S",
+    "version": "2.0.0"
+  },
+  "message": {
+    "order": {
+      "cancellation": {
+        "cancelled_by": "CONSUMER",
+        "reason": { "descriptor": { "code": "002" } }
+      },
+      "cancellation_terms": [
+        {
+          "cancel_by": { "duration": "P2D", "label": "DURATION" },
+          "cancellation_eligible": true,
+          "cancellation_fee": { "percentage": "0" },
+          "fulfillment_state": { "descriptor": { "code": "CONFIRMED" } }
+        }
+      ],
+      "created_at": "2025-11-27T07:22:39.116Z",
+      "fulfillments": [
+        {
+          "agent": {
+            "organization": {
+              "contact": {
+                "email": "poorneshchenna29@gmail.com",
+                "phone": "9392250800"
+              }
+            }
+          },
+          "id": "019a95cf-e05c-7d99-ab53-0bd1af61d7b6",
+          "state": { "descriptor": { "code": "CONFIRMED" } },
+          "stops": [
+            {
+              "authorization": {
+                "status": "UNCLAIMED",
+                "token": "ZTBkY2VkMjgtY2YyNy00YWJiLWI4OWUtNzMyYmE5MzQ3OGY2",
+                "type": "QR",
+                "valid_to": "2025-12-02T06:30:00.000Z"
+              },
+              "time": {
+                "range": {
+                  "end": "2025-12-02T06:30:00.000Z",
+                  "start": "2025-12-02T02:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ],
+          "type": "VISIT",
+          "vehicle": { "category": "SITE" }
+        }
+      ],
+      "id": "e0dced28-cf27-4abb-b89e-732ba93478f6",
+      "items": [
+        {
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ABSTRACT",
+            "images": [
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/71cec06d-7190-4f9f-beaa-8a025b70802f"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/687d2b31-fd8b-4798-a5b3-f2fa49a7ce3d"
+              },
+              {
+                "size_type": "xl",
+                "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/2ccc702d-1072-4401-88bf-62ddcd235044"
+              }
+            ],
+            "long_desc": "Provide a brief summary of your activity in 80 characters or less. This will be the first thing customers see.\n\n",
+            "name": "Test 2",
+            "short_desc": "Provide a brief summary of your activity in 80 characters or less. "
+          },
+          "id": "01993895-3e96-7f9c-b1ec-5246763f328f",
+          "location_ids": ["01993895-da3b-7755-971a-22b6a42241bc"],
+          "tags": [
+            {
+              "descriptor": { "code": "TERMS_AND_CONDITIONS" },
+              "list": [{ "value": "asdf" }, { "value": "jkkl" }]
+            },
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        },
+        {
+          "cancellationTerms": [
+            {
+              "cancel_by": { "duration": "P2D", "label": "DURATION" },
+              "cancellation_eligible": true,
+              "cancellation_fee": { "percentage": "0" },
+              "fulfillment_state": {
+                "descriptor": { "code": "CONFIRMED" }
+              }
+            }
+          ],
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ABSTRACT",
+            "images": [],
+            "name": "pkg",
+            "short_desc": "Provide a brief summary of your activity in 80 characters or less. This will be the first thing customers see.\n\n"
+          },
+          "fulfillment_ids": ["019a95cf-e05c-7d99-ab53-0bd1af61d7b6"],
+          "id": "01993896-524d-7ddc-8781-07611a5a7057",
+          "location_ids": ["01993895-da3b-7755-971a-22b6a42241bc"],
+          "parent_item_id": "01993895-3e96-7f9c-b1ec-5246763f328f",
+          "tags": [
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        },
+        {
+          "category_ids": ["fc688846-1feb-4bf2-970a-036e4c2acbc7"],
+          "descriptor": {
+            "code": "ENTRY_PASS",
+            "images": [],
+            "long_desc": "qww",
+            "name": "Adult",
+            "short_desc": "awdf"
+          },
+          "id": "01993896-6726-7587-914c-862ee73bc49c_122.00_122",
+          "location_ids": ["01993895-da3b-7755-971a-22b6a42241bc"],
+          "parent_item_id": "01993896-524d-7ddc-8781-07611a5a7057",
+          "price": { "currency": "INR", "value": "122" },
+          "quantity": { "selected": { "count": 1 } },
+          "tags": [
+            {
+              "descriptor": { "code": "ADDITIONAL_DETAILS_REQUIRED" },
+              "value": "FALSE"
+            }
+          ],
+          "time": { "duration": "P2D", "label": "VALIDITY" }
+        }
+      ],
+      "payments": [
+        {
+          "collected_by": "BAP",
+          "id": "39ccf35b-0442-4871-bcb1-95976e1b4497",
+          "params": {
+            "amount": "122.00",
+            "currency": "INR",
+            "transaction_id": "HDENTRYPASS0000001811"
+          },
+          "status": "PAID",
+          "type": "PRE-ORDER"
+        }
+      ],
+      "provider": {
+        "descriptor": {
+          "images": [
+            {
+              "size_type": "md",
+              "url": "https://pub-208b9f46501e42dbba9b0be237d52f2c.r2.dev/0b00f625-28a1-4afa-9529-d1f82612ed55"
+            }
+          ],
+          "name": "paris tours"
+        },
+        "id": "RZC3C3B0",
+        "locations": [
+          {
+            "descriptor": {
+              "name": "Bengaluru",
+              "short_desc": "bengaluru"
+            },
+            "gps": "12.96457333768592,77.58395626441552",
+            "id": "01993895-da3b-7755-971a-22b6a42241bc",
+            "rating": "5"
+          }
+        ]
+      },
+      "quote": {
+        "breakup": [
+          {
+            "item": {
+              "id": "01993896-6726-7587-914c-862ee73bc49c_122.00_122",
+              "price": { "currency": "INR", "value": "122" },
+              "quantity": { "selected": { "count": 1 } }
+            },
+            "price": { "currency": "INR", "value": "122.00" },
+            "title": "BASE_PRICE"
+          },
+          {
+            "price": { "currency": "INR", "value": "0" },
+            "title": "TAX"
+          },
+          {
+            "item": {
+              "id": "01993896-6726-7587-914c-862ee73bc49c_122.00_122",
+              "price": { "currency": "INR", "value": "-122" },
+              "quantity": { "selected": { "count": 1 } }
+            },
+            "price": { "currency": "INR", "value": "-122.00" },
+            "title": "REFUND"
+          },
+          {
+            "price": { "currency": "INR", "value": "0" },
+            "title": "CANCELLATION_CHARGES"
+          }
+        ],
+        "price": { "currency": "INR", "value": "0.00" }
+      },
+      "replacement_terms": [
+        {
+          "external_ref": {
+            "mimetype": "text/html",
+            "url": "https://api.unreserved-entry-pass.com/beckn/replacement.html"
+          }
+        }
+      ],
+      "status": "CANCELLED",
+      "tags": [
+        {
+          "descriptor": {
+            "code": "BAP_TERMS",
+            "name": "BAP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_PERCENTAGE" },
+              "value": "1"
+            },
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_TYPE" },
+              "value": "percent"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_WINDOW" },
+              "value": "P30D"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BASIS" },
+              "value": "INVOICE_RECEIPT"
+            },
+            {
+              "descriptor": { "code": "STATIC_TERMS" },
+              "value": "https://api.example-bap.com/booking/terms"
+            }
+          ]
+        },
+        {
+          "descriptor": {
+            "code": "BPP_TERMS",
+            "name": "BPP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_PERCENTAGE" },
+              "value": "1"
+            },
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_TYPE" },
+              "value": "percent"
+            },
+            {
+              "descriptor": { "code": "STATIC_TERMS" },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": { "code": "MANDATORY_ARBITRATION" },
+              "value": "true"
+            },
+            {
+              "descriptor": { "code": "COURT_JURISDICTION" },
+              "value": "New Delhi"
+            },
+            {
+              "descriptor": { "code": "DELAY_INTEREST" },
+              "value": "2.5"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_AMOUNT" },
+              "value": "0.00"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_TYPE" },
+              "value": "NEFT"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BANK_CODE" },
+              "value": "SBIN000001"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER" },
+              "value": "101010101010"
+            }
+          ]
+        }
+      ],
+      "updated_at": "2025-11-27T08:00:18.796Z"
+    }
+  }
+}

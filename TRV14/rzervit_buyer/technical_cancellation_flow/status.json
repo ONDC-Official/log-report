@@ -1,0 +1,20 @@
+{
+  "context": {
+    "action": "status",
+    "bap_id": "ondc.preprod.rzervit.com",
+    "bap_uri": "https://ondc.preprod.rzervit.com/trv14",
+    "bpp_id": "ondc.preprod.highwaydelite.com",
+    "bpp_uri": "https://ondc.preprod.highwaydelite.com/trv14/seller",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:080" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "b6d07fa0-8d87-43f8-8b4d-ea5f29380ff8",
+    "timestamp": "2025-11-28T11:51:31.102Z",
+    "transaction_id": "57bee679-1038-4fbc-9cd5-79dbca5dab36",
+    "ttl": "PT30S",
+    "version": "2.0.0"
+  },
+  "message": { "ref_id": "57bee679-1038-4fbc-9cd5-79dbca5dab36" }
+}

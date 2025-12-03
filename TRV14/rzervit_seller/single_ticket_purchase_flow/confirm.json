@@ -1,0 +1,183 @@
+{
+  "context": {
+    "action": "confirm",
+    "bap_id": "ondc.preprod.highwaydelite.com",
+    "bap_uri": "https://ondc.preprod.highwaydelite.com/trv14",
+    "bpp_id": "ondc.preprod.rzervit.com",
+    "bpp_uri": "https://ondc.preprod.rzervit.com/trv14/seller",
+    "domain": "ONDC:TRV14",
+    "location": {
+      "city": { "code": "std:040" },
+      "country": { "code": "IND" }
+    },
+    "message_id": "a003d229-c744-415a-905f-12ef3320b92e",
+    "timestamp": "2025-11-10T04:50:08.487Z",
+    "transaction_id": "da8e6dae-1b5a-444a-9b7b-8baa0d3e5f45",
+    "ttl": "PT30S",
+    "version": "2.0.0"
+  },
+  "message": {
+    "order": {
+      "billing": {
+        "email": "poorneshchena29@gmail.com",
+        "name": "Poornesh Chenna",
+        "phone": "+91-9392250801"
+      },
+      "fulfillments": [
+        {
+          "id": "019a196b-3655-73e4-a893-4c6e7f3fbeda",
+          "stops": [
+            {
+              "time": {
+                "range": {
+                  "end": "2025-11-11T12:45:00.000Z",
+                  "start": "2025-11-11T10:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ]
+        },
+        {
+          "id": "019a196b-3656-7ab4-9664-388c27e7848d",
+          "stops": [
+            {
+              "time": {
+                "range": {
+                  "end": "2025-11-11T12:45:00.000Z",
+                  "start": "2025-11-11T10:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ]
+        },
+        {
+          "id": "019a196b-c915-70a0-abf2-1f196f42ad9d",
+          "stops": [
+            {
+              "time": {
+                "range": {
+                  "end": "2025-11-11T14:45:00.000Z",
+                  "start": "2025-11-11T14:30:00.000Z"
+                }
+              },
+              "type": "START"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "0199be1c-4270-7a86-b83b-7acaf6e5b665_30.00_200",
+          "parent_item_id": "0199be1c-1ca2-7feb-8612-ea8b8b5bfa0e",
+          "quantity": { "selected": { "count": 1 } }
+        },
+        {
+          "id": "0199be1c-5521-76e4-ace5-7e570a501950_30.00_200",
+          "parent_item_id": "0199be1c-1ca2-7feb-8612-ea8b8b5bfa0e",
+          "quantity": { "selected": { "count": 1 } }
+        },
+        {
+          "id": "0199d21d-e0c3-7552-8cbf-c3765d3137f4_40.00_300",
+          "parent_item_id": "0199d21d-af9e-7d17-9edb-02664f05726e",
+          "quantity": { "selected": { "count": 1 } }
+        }
+      ],
+      "payments": [
+        {
+          "collected_by": "BAP",
+          "id": "a9730730-2b0a-4cff-bdb2-84b7834a33fd",
+          "params": {
+            "amount": "132.00",
+            "currency": "INR",
+            "transaction_id": "HDENTRYPASS0000001608"
+          },
+          "status": "PAID",
+          "type": "PRE-ORDER"
+        }
+      ],
+      "provider": { "id": "RZ6C8028" },
+      "tags": [
+        {
+          "descriptor": {
+            "code": "BAP_TERMS",
+            "name": "BAP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_PERCENTAGE" },
+              "value": "1"
+            },
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_TYPE" },
+              "value": "percent"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_WINDOW" },
+              "value": "P30D"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BASIS" },
+              "value": "INVOICE_RECEIPT"
+            },
+            {
+              "descriptor": { "code": "STATIC_TERMS" },
+              "value": "https://api.example-bap.com/booking/terms"
+            }
+          ]
+        },
+        {
+          "descriptor": {
+            "code": "BPP_TERMS",
+            "name": "BPP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_PERCENTAGE" },
+              "value": "1"
+            },
+            {
+              "descriptor": { "code": "BUYER_FINDER_FEES_TYPE" },
+              "value": "percent"
+            },
+            {
+              "descriptor": { "code": "STATIC_TERMS" },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": { "code": "MANDATORY_ARBITRATION" },
+              "value": "true"
+            },
+            {
+              "descriptor": { "code": "COURT_JURISDICTION" },
+              "value": "New Delhi"
+            },
+            {
+              "descriptor": { "code": "DELAY_INTEREST" },
+              "value": "2.5"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_AMOUNT" },
+              "value": "130.68 INR"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_TYPE" },
+              "value": "NEFT"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BANK_CODE" },
+              "value": "SBIN000001"
+            },
+            {
+              "descriptor": { "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER" },
+              "value": "101010101010"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
