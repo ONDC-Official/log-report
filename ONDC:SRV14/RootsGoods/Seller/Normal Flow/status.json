@@ -1,0 +1,26 @@
+{
+  "context": {
+    "domain": "ONDC:SRV14",
+    "location": {
+      "city": {
+        "code": "std:080"
+      },
+      "country": {
+        "code": "IND"
+      }
+    },
+    "action": "status",
+    "version": "2.0.0",
+    "bap_id": "mock.ondc.org/api",
+    "bap_uri": "https://mock.ondc.org/api/services/bap",
+    "bpp_id": "qualityapi.rootsgoods.com",
+    "bpp_uri": "https://qualityapi.rootsgoods.com",
+    "transaction_id": "cfaf63b9-3d37-4f7b-9b0f-fb4d8c1e3d0c",
+    "message_id": "eaedfc26-941b-47fc-b784-3e71c0ab0e35",
+    "timestamp": "2025-12-01T16:48:11.002Z",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "order_id": "56b748ae-bd8d-44f7-bddb-ab68ea96f4a1"
+  }
+}

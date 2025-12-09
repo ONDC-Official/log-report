@@ -1,0 +1,87 @@
+{
+  "context": {
+    "domain": "ONDC:SRV14",
+    "location": {
+      "city": {
+        "code": "std:080"
+      },
+      "country": {
+        "code": "IND"
+      }
+    },
+    "action": "search",
+    "version": "2.0.0",
+    "bap_id": "mock.ondc.org/api",
+    "bap_uri": "https://mock.ondc.org/api/services/bap",
+    "transaction_id": "cfaf63b9-3d37-4f7b-9b0f-fb4d8c1e3d0c",
+    "message_id": "28b7e8cc-8b7b-4447-ac05-6a8b55809495",
+    "timestamp": "2025-12-01T16:38:57.476Z",
+    "ttl": "PT30S",
+    "bpp_uri": "https://qualityapi.rootsgoods.com"
+  },
+  "message": {
+    "intent": {
+      "item": {
+        "category": {
+          "id": "SRV14-*"
+        }
+      },
+      "fulfillment": {
+        "type": "Seller-Fulfilled",
+        "stops": [
+          {
+            "type": "end",
+            "time": {
+              "range": {
+                "start": "2024-04-04T22:00:00.000Z"
+              }
+            },
+            "location": {
+              "gps": "12.974002,77.613458",
+              "area_code": "560001"
+            }
+          }
+        ]
+      }
+    },
+    "payment": {
+      "type": "PRE-FULFILLMENT",
+      "collected_by": "BAP"
+    },
+    "tags": [
+      {
+        "descriptor": {
+          "code": "BAP_TERMS"
+        },
+        "display": false,
+        "list": [
+          {
+            "descriptor": {
+              "code": "FINDER_FEE_TYPE"
+            },
+            "value": "percent"
+          },
+          {
+            "descriptor": {
+              "code": "FINDER_FEE_AMOUNT"
+            },
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "descriptor": {
+          "code": "BAP_DETAILS"
+        },
+        "list": [
+          {
+            "descriptor": {
+              "code": "BAP_TYPE"
+            },
+            "value": "FARMER"
+          }
+        ]
+      }
+    ]
+  }
+}

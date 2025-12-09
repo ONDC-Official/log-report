@@ -1,0 +1,421 @@
+{
+  "context": {
+    "domain": "ONDC:SRV14",
+    "location": {
+      "city": {
+        "code": "std:080"
+      },
+      "country": {
+        "code": "IND"
+      }
+    },
+    "action": "on_status",
+    "version": "2.0.0",
+    "bap_id": "mock.ondc.org/api",
+    "bap_uri": "https://mock.ondc.org/api/services/bap",
+    "bpp_id": "qualityapi.rootsgoods.com",
+    "bpp_uri": "https://qualityapi.rootsgoods.com",
+    "transaction_id": "cfaf63b9-3d37-4f7b-9b0f-fb4d8c1e3d0c",
+    "message_id": "eaedfc26-941b-47fc-b784-3e71c0ab0e35",
+    "timestamp": "2025-12-01T16:48:12.061Z",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "order": {
+      "id": "56b748ae-bd8d-44f7-bddb-ab68ea96f4a1",
+      "status": "Completed",
+      "provider": {
+        "id": "550e8400-e29b-41d4-a716-446655440001",
+        "locations": [
+          {
+            "id": "550e8400-e29b-41d4-a716-446655440003"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440002",
+          "location_ids": [
+            "550e8400-e29b-41d4-a716-446655440003"
+          ],
+          "fulfillment_ids": [
+            "550e8400-e29b-41d4-a716-446655440004"
+          ],
+          "quantity": {
+            "selected": {
+              "count": 1
+            }
+          },
+          "xinput": {
+            "form": {
+              "id": "form_1"
+            },
+            "form_response": {
+              "status": "SUCCESS",
+              "submission_id": "14dd6e66-4eff-4407-a25b-a361befdee2d"
+            }
+          },
+          "cancellation_terms": [
+            {
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "PENDING"
+                }
+              },
+              "cancellation_fee": {
+                "percentage": "0.00"
+              }
+            },
+            {
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "IN_PROGRESS"
+                }
+              },
+              "cancellation_fee": {
+                "percentage": "50.00"
+              }
+            },
+            {
+              "fulfillment_state": {
+                "descriptor": {
+                  "code": "COMPLETED"
+                }
+              },
+              "cancellation_fee": {
+                "percentage": "100.00"
+              }
+            }
+          ],
+          "tags": [
+            {
+              "descriptor": {
+                "code": "REPORT_REQUIREMENT"
+              },
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "REPORT_DEADLINE"
+                  },
+                  "value": "2025-12-01T18:48:12.061Z"
+                },
+                {
+                  "descriptor": {
+                    "code": "CROP"
+                  },
+                  "value": "MAIZE"
+                },
+                {
+                  "descriptor": {
+                    "code": "ANALYSIS_TYPE"
+                  },
+                  "value": "QUALITY_ANALYSIS"
+                },
+                {
+                  "descriptor": {
+                    "code": "DATE_OF_SOWING"
+                  },
+                  "value": "2025-09-02T16:48:12.061Z"
+                },
+                {
+                  "descriptor": {
+                    "code": "FARM_STATUS"
+                  },
+                  "value": "IRRIGATED"
+                },
+                {
+                  "descriptor": {
+                    "code": "ACRAGE"
+                  },
+                  "value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "billing": {
+        "name": "ONDC buyer",
+        "address": "22, Mahatma Gandhi Rd, Craig Park Layout, Ashok Nagar, Bengaluru, Karnataka 560001",
+        "state": {
+          "name": "Karnataka"
+        },
+        "city": {
+          "name": "Bengaluru"
+        },
+        "tax_id": "XXXXXXXXXXXXXXX",
+        "email": "nobody@nomail.com",
+        "phone": "9886098860"
+      },
+      "fulfillments": [
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440004",
+          "state": {
+            "descriptor": {
+              "code": "REPORT_SHARED"
+            }
+          },
+          "type": "Seller-Fulfilled",
+          "tracking": false,
+          "stops": [
+            {
+              "type": "start",
+              "location": {
+                "id": "550e8400-e29b-41d4-a716-446655440003",
+                "descriptor": {
+                  "name": "RootsGoods Quality Analysis Lab"
+                },
+                "gps": "12.967555,77.749666"
+              },
+              "time": {
+                "range": {
+                  "start": "2025-12-01T14:48:12.061Z",
+                  "end": "2025-12-01T15:48:12.061Z"
+                },
+                "timestamp": "2025-12-01T14:48:12.061Z"
+              },
+              "contact": {
+                "phone": "9483004926",
+                "email": "hegdekudgi@rootsgoods.com"
+              },
+              "person": {
+                "name": "Quality Analyst"
+              }
+            },
+            {
+              "type": "end",
+              "location": {
+                "gps": "12.974002,77.613458",
+                "address": "Digital Service - Certificate Delivered",
+                "city": {
+                  "name": "Bengaluru"
+                },
+                "country": {
+                  "code": "IND"
+                },
+                "area_code": "560001",
+                "state": {
+                  "name": "Karnataka"
+                }
+              },
+              "contact": {
+                "phone": "9886098860",
+                "email": "nobody@nomail.com"
+              },
+              "time": {
+                "label": "confirmed",
+                "range": {
+                  "start": "2025-12-01T16:18:12.061Z",
+                  "end": "2025-12-01T16:48:12.061Z"
+                },
+                "timestamp": "2025-12-01T16:48:12.061Z"
+              },
+              "person": {
+                "name": "ONDC buyer"
+              },
+              "instructions": {
+                "name": "Quality Analysis Complete",
+                "short_desc": "Your maize quality analysis certificate is ready and has been shared with you"
+              },
+              "authorization": {
+                "type": "DIGITAL_CERTIFICATE",
+                "token": "CERT_56b748ae-bd8d-44f7-bddb-ab68ea96f4a1",
+                "valid_from": "2025-12-01T16:18:12.061Z",
+                "valid_to": "2026-12-01T16:48:12.061Z",
+                "status": "valid"
+              }
+            }
+          ],
+          "rateable": true
+        }
+      ],
+      "quote": {
+        "price": {
+          "currency": "INR",
+          "value": "500"
+        },
+        "breakup": [
+          {
+            "title": "Maize Quality Analysis Certificate",
+            "price": {
+              "currency": "INR",
+              "value": "500"
+            },
+            "item": {
+              "id": "550e8400-e29b-41d4-a716-446655440002",
+              "quantity": {
+                "selected": {
+                  "count": 1
+                }
+              },
+              "price": {
+                "currency": "INR",
+                "value": "500"
+              }
+            },
+            "tags": [
+              {
+                "descriptor": {
+                  "code": "title"
+                },
+                "list": [
+                  {
+                    "descriptor": {
+                      "code": "type"
+                    },
+                    "value": "item"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "tax",
+            "price": {
+              "currency": "INR",
+              "value": "0"
+            },
+            "item": {
+              "id": "550e8400-e29b-41d4-a716-446655440002"
+            },
+            "tags": [
+              {
+                "descriptor": {
+                  "code": "title"
+                },
+                "list": [
+                  {
+                    "descriptor": {
+                      "code": "type"
+                    },
+                    "value": "tax"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "discount",
+            "price": {
+              "currency": "INR",
+              "value": "0"
+            },
+            "item": {
+              "id": "550e8400-e29b-41d4-a716-446655440002"
+            },
+            "tags": [
+              {
+                "descriptor": {
+                  "code": "title"
+                },
+                "list": [
+                  {
+                    "descriptor": {
+                      "code": "type"
+                    },
+                    "value": "discount"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ttl": "P1D"
+      },
+      "payments": [
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440005",
+          "collected_by": "BAP",
+          "params": {
+            "amount": "500",
+            "currency": "INR",
+            "bank_account_number": "159000200001703",
+            "virtual_payment_address": "paytmqr5gw1ix@ptys"
+          },
+          "status": "PAID",
+          "type": "PRE-FULFILLMENT",
+          "tags": [
+            {
+              "descriptor": {
+                "code": "Settlement_Details"
+              },
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "Counterparty"
+                  },
+                  "value": "BPP"
+                },
+                {
+                  "descriptor": {
+                    "code": "Mode"
+                  },
+                  "value": "UPI"
+                },
+                {
+                  "descriptor": {
+                    "code": "Beneficiary_Name"
+                  },
+                  "value": "RootsGoods Private Limited"
+                },
+                {
+                  "descriptor": {
+                    "code": "Bank_Account_No"
+                  },
+                  "value": "159000200001703"
+                },
+                {
+                  "descriptor": {
+                    "code": "Ifsc_Code"
+                  },
+                  "value": "FDRL0001590"
+                },
+                {
+                  "descriptor": {
+                    "code": "UPI_Address"
+                  },
+                  "value": "paytmqr5gw1ix@ptys"
+                }
+              ]
+            },
+            {
+              "descriptor": {
+                "code": "Buyer_Finder_Fee"
+              },
+              "list": [
+                {
+                  "descriptor": {
+                    "code": "Buyer_Finder_Fee_Type"
+                  },
+                  "value": "percentage"
+                },
+                {
+                  "descriptor": {
+                    "code": "Buyer_Finder_Fee_Amount"
+                  },
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "url": "https://qualityapi.rootsgoods.com/certificate/56b748ae-bd8d-44f7-bddb-ab68ea96f4a1",
+          "label": "QUALITY_CERTIFICATE"
+        },
+        {
+          "url": "https://qualityapi.rootsgoods.com/report/56b748ae-bd8d-44f7-bddb-ab68ea96f4a1",
+          "label": "ANALYSIS_REPORT"
+        },
+        {
+          "url": "https://qualityapi.rootsgoods.com/invoice/56b748ae-bd8d-44f7-bddb-ab68ea96f4a1",
+          "label": "INVOICE"
+        }
+      ],
+      "created_at": "2025-12-01T16:45:58.269Z",
+      "updated_at": "2025-12-01T16:48:12.061Z"
+    }
+  }
+}
