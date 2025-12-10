@@ -1,0 +1,230 @@
+{
+    "context": {
+        "domain": "ONDC:SRV14",
+        "location": {
+            "city": {
+                "code": "std:011"
+            },
+            "country": {
+                "code": "IND"
+            }
+        },
+        "action": "confirm",
+        "version": "2.0.0",
+        "bap_id": "mock.ondc.org/api",
+        "bap_uri": "https://mock.ondc.org/api/services/bap",
+        "transaction_id": "bb0106ab-3d90-489a-9d07-6899e2fe2a94",
+        "message_id": "1df91eb1-67fa-4607-9c3a-7eb6b1c43a58",
+        "timestamp": "2025-11-27T08:29:33.203Z",
+        "ttl": "PT30S",
+        "bpp_uri": "https://ondc-preprod.sequelstring.com/seller/assaying",
+        "bpp_id": "ondc-preprod.sequelstring.com/seller/assaying"
+    },
+    "message": {
+        "order": {
+            "provider": {
+                "id": "63a0a6f3-c69e-4bc7-ac51-b0ec0edcf18c",
+                "locations": [
+                    {
+                        "id": "L1"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "id": "6acb03db-e74e-490a-ab58-b1490e50f92c",
+                    "location_ids": [
+                        "e3c2c8f3-9b86-4505-ab8b-8adfb1b3abae"
+                    ],
+                    "fulfillment_ids": [
+                        "SSF1"
+                    ],
+                    "quantity": {
+                        "selected": {
+                            "count": 1
+                        }
+                    }
+                }
+            ],
+            "fulfillments": [
+                {
+                    "id": "SSF1",
+                    "type": "Seller-Fulfilled",
+                    "tracking": false,
+                    "state": {
+                        "descriptor": {
+                            "code": "Serviceable"
+                        }
+                    },
+                    "stops": [
+                        {
+                            "type": "end",
+                            "location": {
+                                "gps": "12.974002,77.613458",
+                                "area_code": "560001"
+                            },
+                            "time": {
+                                "label": "confirmed",
+                                "range": {
+                                    "start": "2025-11-27T00:00:00.000Z",
+                                    "end": "2025-11-28T00:00:00.000Z"
+                                }
+                            },
+                            "contact": {
+                                "email": "nobody@nomail.com"
+                            },
+                            "person": {
+                                "name": "Ramu"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "quote": {
+                "price": {
+                    "currency": "INR",
+                    "value": "300.00"
+                },
+                "breakup": [
+                    {
+                        "title": "Testing for Arhar Whole",
+                        "price": {
+                            "currency": "INR",
+                            "value": "300.00"
+                        },
+                        "item": {
+                            "id": "6acb03db-e74e-490a-ab58-b1490e50f92c",
+                            "quantity": {
+                                "selected": {
+                                    "count": 1
+                                }
+                            },
+                            "price": {
+                                "currency": "INR",
+                                "value": "300"
+                            }
+                        },
+                        "tags": [
+                            {
+                                "descriptor": {
+                                    "code": "title"
+                                },
+                                "list": [
+                                    {
+                                        "descriptor": {
+                                            "code": "type"
+                                        },
+                                        "value": "item"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "ttl": "P1D"
+            },
+            "billing": {
+                "name": "ONDC buyer",
+                "address": "22, Mahatma Gandhi Rd, Craig Park Layout, Ashok Nagar, Bengaluru, Karnataka 560001",
+                "state": {
+                    "name": "Karnataka"
+                },
+                "city": {
+                    "name": "Bengaluru"
+                },
+                "tax_id": "XXXXXXXXXXXXXXX",
+                "email": "nobody@nomail.com",
+                "phone": "9886098860"
+            },
+            "payments": [
+                {
+                    "type": "PRE-FULFILLMENT",
+                    "collected_by": "BAP",
+                    "id": "48072db6-14c0-419f-a510-ee402a3de632",
+                    "params": {
+                        "currency": "INR",
+                        "amount": "300.00",
+                        "bank_account_number": "xxxxx",
+                        "virtual_payment_address": "nirdosh@okicici",
+                        "transaction_id": "e17a6ea2-fcb6-46db-8366-9f1b269f2b20"
+                    },
+                    "tags": [
+                        {
+                            "descriptor": {
+                                "code": "SETTLEMENT_DETAILS"
+                            },
+                            "list": [
+                                {
+                                    "descriptor": {
+                                        "code": "Counterparty"
+                                    },
+                                    "value": "BPP"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Mode"
+                                    },
+                                    "value": "NEFT"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Beneficiary_Name"
+                                    },
+                                    "value": "xxxxx"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Bank_Account_No"
+                                    },
+                                    "value": "xxxxx"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Ifsc_Code"
+                                    },
+                                    "value": "xxxxx"
+                                }
+                            ]
+                        },
+                        {
+                            "descriptor": {
+                                "code": "Buyer_Finder_Fee"
+                            },
+                            "list": [
+                                {
+                                    "descriptor": {
+                                        "code": "Buyer_Finder_Fee_Type"
+                                    },
+                                    "value": "percentage"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Buyer_Finder_Fee_Amount"
+                                    },
+                                    "value": "0"
+                                }
+                            ]
+                        }
+                    ],
+                    "status": "PAID"
+                },
+                {
+                    "params": {
+                        "transaction_id": "237b81e6-827e-4d0b-8a7a-df7295ca9c40"
+                    },
+                    "status": "NOT-PAID"
+                }
+            ],
+            "id": "92f44197-baa1-4bdd-a12c-df7b15c22565",
+            "status": "Created",
+            "created_at": "2025-11-27T08:29:33.203Z",
+            "updated_at": "2025-11-27T08:29:33.203Z",
+            "xinput": {
+                "form": {
+                    "submission_id": "f6c9439a-d24c-4c0b-9222-8f75d1491218",
+                    "status": "SUCCESS"
+                }
+            }
+        }
+    }
+}

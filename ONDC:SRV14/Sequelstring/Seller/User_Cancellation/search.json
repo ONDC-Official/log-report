@@ -1,0 +1,87 @@
+{
+    "context": {
+        "domain": "ONDC:SRV14",
+        "location": {
+            "city": {
+                "code": "std:011"
+            },
+            "country": {
+                "code": "IND"
+            }
+        },
+        "action": "search",
+        "version": "2.0.0",
+        "bap_id": "mock.ondc.org/api",
+        "bap_uri": "https://mock.ondc.org/api/services/bap",
+        "transaction_id": "4b5ffed3-0f62-41a6-8c1f-8023672d097b",
+        "message_id": "abdea153-e293-4334-a258-570a38428194",
+        "timestamp": "2025-11-27T08:17:44.667Z",
+        "ttl": "PT30S",
+        "bpp_uri": "https://ondc-preprod.sequelstring.com/seller/assaying"
+    },
+    "message": {
+        "intent": {
+            "item": {
+                "category": {
+                    "id": "SRV14-*"
+                }
+            },
+            "fulfillment": {
+                "type": "Seller-Fulfilled",
+                "stops": [
+                    {
+                        "type": "end",
+                        "time": {
+                            "range": {
+                                "start": "2024-04-04T22:00:00.000Z"
+                            }
+                        },
+                        "location": {
+                            "gps": "12.974002,77.613458",
+                            "area_code": "560001"
+                        }
+                    }
+                ]
+            },
+            "payment": {
+                "type": "PRE-FULFILLMENT",
+                "collected_by": "BAP"
+            },
+            "tags": [
+                {
+                    "descriptor": {
+                        "code": "BAP_TERMS"
+                    },
+                    "display": false,
+                    "list": [
+                        {
+                            "descriptor": {
+                                "code": "FINDER_FEE_TYPE"
+                            },
+                            "value": "percent"
+                        },
+                        {
+                            "descriptor": {
+                                "code": "FINDER_FEE_AMOUNT"
+                            },
+                            "value": "0"
+                        }
+                    ]
+                },
+                {
+                    "descriptor": {
+                        "code": "BAP_DETAILS"
+                    },
+                    "list": [
+                        {
+                            "descriptor": {
+                                "code": "BAP_TYPE"
+                            },
+                            "value": "FARMER"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

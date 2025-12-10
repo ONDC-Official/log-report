@@ -1,0 +1,336 @@
+{
+    "context": {
+        "domain": "ONDC:SRV14",
+        "location": {
+            "city": {
+                "code": "std:011"
+            },
+            "country": {
+                "code": "IND"
+            }
+        },
+        "action": "on_status",
+        "version": "2.0.0",
+        "bap_id": "mock.ondc.org/api",
+        "bap_uri": "https://mock.ondc.org/api/services/bap",
+        "transaction_id": "d9008e8b-aa11-4777-bb3e-0d5c536333aa",
+        "message_id": "79a6eef7-6bea-482f-bf87-0d8f1e77be43",
+        "timestamp": "2025-11-27T08:05:12.923Z",
+        "ttl": "PT30S",
+        "bpp_uri": "https://ondc-preprod.sequelstring.com/seller/assaying",
+        "bpp_id": "ondc-preprod.sequelstring.com/seller/assaying"
+    },
+    "message": {
+        "order": {
+            "id": "dd29cd1f-9a9b-45c6-b49b-447ea9334f7c",
+            "status": "In-progress",
+            "provider": {
+                "id": "63a0a6f3-c69e-4bc7-ac51-b0ec0edcf18c",
+                "locations": [
+                    {
+                        "id": "L1"
+                    }
+                ],
+                "rateable": true
+            },
+            "fulfillments": [
+                {
+                    "id": "SSF1",
+                    "state": {
+                        "descriptor": {
+                            "code": "RECEIVED_AT_LAB"
+                        }
+                    },
+                    "type": "Seller-Fulfilled",
+                    "tracking": false,
+                    "stops": [
+                        {
+                            "type": "end",
+                            "location": {
+                                "gps": "12.974002,77.613458",
+                                "area_code": "560001"
+                            },
+                            "time": {
+                                "label": "confirmed",
+                                "range": {
+                                    "start": "2025-11-27T00:00:00.000Z",
+                                    "end": "2025-11-28T00:00:00.000Z"
+                                }
+                            },
+                            "contact": {
+                                "email": "nobody@nomail.com"
+                            },
+                            "person": {
+                                "name": "Ramu"
+                            },
+                            "instructions": {
+                                "name": "Special Instructions",
+                                "short_desc": "Will be reaching in next one hour, Please keep the sample handy"
+                            },
+                            "authorization": {
+                                "type": "OTP",
+                                "token": "8365",
+                                "valid_from": "2025-11-27T07:48:51.243Z",
+                                "valid_to": "2025-11-28T07:48:51.243Z",
+                                "status": "valid"
+                            }
+                        },
+                        {
+                            "type": "start",
+                            "location": {
+                                "id": "e3c2c8f3-9b86-4505-ab8b-8adfb1b3abae",
+                                "descriptor": {
+                                    "name": "Sequelstring Assaying Lab"
+                                },
+                                "gps": "28.497124,77.159740"
+                            },
+                            "time": {
+                                "range": {
+                                    "start": "2025-11-27T07:48:51.253Z",
+                                    "end": "2025-11-28T07:48:51.253Z"
+                                }
+                            },
+                            "contact": {
+                                "phone": "9876543210",
+                                "email": "john.travolta@assaying.com"
+                            },
+                            "person": {
+                                "name": "John Travolta"
+                            }
+                        }
+                    ],
+                    "rateable": true
+                }
+            ],
+            "quote": {
+                "price": {
+                    "currency": "INR",
+                    "value": "300.00"
+                },
+                "breakup": [
+                    {
+                        "title": "Testing for Arhar Whole",
+                        "price": {
+                            "currency": "INR",
+                            "value": "300.00"
+                        },
+                        "item": {
+                            "id": "6acb03db-e74e-490a-ab58-b1490e50f92c",
+                            "quantity": {
+                                "selected": {
+                                    "count": 1
+                                }
+                            },
+                            "price": {
+                                "currency": "INR",
+                                "value": "300"
+                            }
+                        },
+                        "tags": [
+                            {
+                                "descriptor": {
+                                    "code": "title"
+                                },
+                                "list": [
+                                    {
+                                        "descriptor": {
+                                            "code": "type"
+                                        },
+                                        "value": "item"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "ttl": "P1D"
+            },
+            "billing": {
+                "name": "ONDC buyer",
+                "address": "22, Mahatma Gandhi Rd, Craig Park Layout, Ashok Nagar, Bengaluru, Karnataka 560001",
+                "state": {
+                    "name": "Karnataka"
+                },
+                "city": {
+                    "name": "Bengaluru"
+                },
+                "tax_id": "XXXXXXXXXXXXXXX",
+                "email": "nobody@nomail.com",
+                "phone": "9886098860"
+            },
+            "payments": [
+                {
+                    "type": "PRE-FULFILLMENT",
+                    "collected_by": "BAP",
+                    "id": "4b2e93de-eb5c-41e9-b1dd-432d71ec3700",
+                    "params": {
+                        "currency": "INR",
+                        "amount": "300.00",
+                        "bank_account_number": "xxxxx",
+                        "virtual_payment_address": "nirdosh@okicici"
+                    },
+                    "tags": [
+                        {
+                            "descriptor": {
+                                "code": "SETTLEMENT_DETAILS"
+                            },
+                            "list": [
+                                {
+                                    "descriptor": {
+                                        "code": "Counterparty"
+                                    },
+                                    "value": "BPP"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Mode"
+                                    },
+                                    "value": "NEFT"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Beneficiary_Name"
+                                    },
+                                    "value": "xxxxx"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Bank_Account_No"
+                                    },
+                                    "value": "xxxxx"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Ifsc_Code"
+                                    },
+                                    "value": "xxxxx"
+                                }
+                            ]
+                        },
+                        {
+                            "descriptor": {
+                                "code": "Buyer_Finder_Fee"
+                            },
+                            "list": [
+                                {
+                                    "descriptor": {
+                                        "code": "Buyer_Finder_Fee_Type"
+                                    },
+                                    "value": "percentage"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "Buyer_Finder_Fee_Amount"
+                                    },
+                                    "value": "0"
+                                }
+                            ]
+                        }
+                    ],
+                    "status": "PAID"
+                }
+            ],
+            "items": [
+                {
+                    "id": "6acb03db-e74e-490a-ab58-b1490e50f92c",
+                    "location_ids": [
+                        "e3c2c8f3-9b86-4505-ab8b-8adfb1b3abae"
+                    ],
+                    "fulfillment_ids": [
+                        "SSF1"
+                    ],
+                    "quantity": {
+                        "selected": {
+                            "count": 1
+                        }
+                    },
+                    "cancellation_terms": [
+                        {
+                            "fulfillment_state": {
+                                "descriptor": {
+                                    "code": "PENDING"
+                                }
+                            },
+                            "cancellation_fee": {
+                                "percentage": 0
+                            }
+                        },
+                        {
+                            "fulfillment_state": {
+                                "descriptor": {
+                                    "code": "IN_TRANSIT"
+                                }
+                            },
+                            "cancellation_fee": {
+                                "percentage": 0
+                            }
+                        }
+                    ],
+                    "tags": [
+                        {
+                            "descriptor": {
+                                "code": "RESCHEDULE_TERMS"
+                            },
+                            "list": [
+                                {
+                                    "descriptor": {
+                                        "code": "fulfillment_state"
+                                    },
+                                    "value": "Pending"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "RESCHEDULE_ELIGIBLE"
+                                    },
+                                    "value": "true"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "RESCHEDULE_FEE"
+                                    },
+                                    "value": "0.0"
+                                },
+                                {
+                                    "descriptor": {
+                                        "code": "RESCHEDULE_WITHIN"
+                                    },
+                                    "value": "PT1D"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "cancellation_terms": [
+                {
+                    "fulfillment_state": {
+                        "descriptor": {
+                            "code": "PENDING"
+                        }
+                    },
+                    "cancellation_fee": {
+                        "percentage": 0
+                    }
+                },
+                {
+                    "fulfillment_state": {
+                        "descriptor": {
+                            "code": "IN_TRANSIT"
+                        }
+                    },
+                    "cancellation_fee": {
+                        "percentage": 0
+                    }
+                }
+            ],
+            "created_at": "2025-11-27T07:43:24.251Z",
+            "updated_at": "2025-11-27T08:05:12.923Z",
+            "documents": [
+                {
+                    "url": "https://ondc-preprod.sequelstring.com/seller/assaying/invoice/dd29cd1f-9a9b-45c6-b49b-447ea9334f7c",
+                    "label": "INVOICE"
+                }
+            ]
+        }
+    }
+}
